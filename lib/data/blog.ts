@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'pergola-bioclimatique-gel-neige-lames',
+    titre: 'Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer',
+    extrait:
+      "Des lames à la verticale un matin de gelée, ou une pergola qui refuse de bouger, ce n'est pas une panne : c'est le plus souvent la protection antigel de l'automatisme. La structure aluminium ne craint pas le froid, mais une manœuvre forcée fait souffrir la motorisation, les joints et les axes de lames ; voici les bons gestes à Libourne et en Gironde.",
+    date: '2026-11-30',
+    categorie: 'Guide · Pergolas aluminium',
+    image: '/images/blog/pergola-bioclimatique-gel-neige-lames/grillage-metallique-givre-gelee-blanche.webp',
+    imageLargeur: 1200,
+    imageHauteur: 646,
+  },
+  {
     slug: 'plui-libournais-extension-bois',
     titre: 'Extension bois dans le Libournais : ce que le nouveau PLUi change à votre projet',
     extrait:

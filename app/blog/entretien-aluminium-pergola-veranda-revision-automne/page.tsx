@@ -537,7 +537,11 @@ export default function ArticleEntretienAluminiumPage() {
                 prend du retard sur ses voisines ou qui laisse un jour de lumière en position fermée signale presque
                 toujours un joint de lame déchaussé, un débris coincé en about ou une lame qui a bougé sur son axe. On
                 nettoie les joints de lames en même temps que le laquage, à l&apos;eau savonneuse, sans jamais tirer
-                dessus.
+                dessus. Cet essai se fait par temps doux : une lame prise par le givre ne se manœuvre pas, et{' '}
+                <a href="/blog/pergola-bioclimatique-gel-neige-lames" className={lienInterne}>
+                  la protection antigel qui remet les lames à la verticale par temps de gel
+                </a>{' '}
+                explique bien des « pannes » de l&apos;hiver.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 <strong className="text-primary font-semibold">Les stores à zip.</strong> La fermeture à glissière doit

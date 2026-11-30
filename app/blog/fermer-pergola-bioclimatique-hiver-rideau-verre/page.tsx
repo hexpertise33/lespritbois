@@ -380,7 +380,11 @@ export default function ArticleFermerPergolaPage() {
                 de côté, ni des feuilles qui traversent. Fermer un ou deux côtés supprime ces trois nuisances d&apos;un
                 coup. Le mobilier reste dehors et propre, le sol reste sec, on ressort la table dès le premier week-end
                 de mars et on la rentre fin novembre au lieu de fin septembre. Par une journée ensoleillée d&apos;hiver,
-                un volume fermé et vitré se réchauffe même agréablement en milieu de journée.
+                un volume fermé et vitré se réchauffe même agréablement en milieu de journée. Seule surprise possible,
+                une toiture trouvée ouverte un matin de gelée : c&apos;est le plus souvent{' '}
+                <a href="/blog/pergola-bioclimatique-gel-neige-lames" className={lienInterne}>
+                  la fonction antigel qui place les lames de la pergola à la verticale
+                </a>, pas une panne.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-6">
                 Ce qu&apos;on ne gagne pas, il faut l&apos;entendre aussi clairement.{' '}

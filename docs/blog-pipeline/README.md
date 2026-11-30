@@ -2349,7 +2349,21 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-11-09 | publié  | Extension en ossature bois : toit plat, monopente ou deux pentes ? | toiture-extension-ossature-bois-toit-plat-ou-pente |
 | 2026-11-22 | publié  | Une pergola devant la baie vitrée : la maison sera-t-elle plus sombre en hiver ? | pergola-baie-vitree-lumiere-hiver |
 | 2026-11-26 | publié  | Extension bois dans le Libournais : ce que le nouveau PLUi change à votre projet | plui-libournais-extension-bois |
-| 2026-11-22 | proposé | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
+| 2026-11-30 | publié  | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
+
+**Run du 28/11/2026, publié le 30/11 après validation de David (redaté au 30/11).** Test de cadence
+passé sur la version commitée (dernière entrée : 26/11). Le 26/11 étant bois, sujet
+aluminium : seul angle de la réserve (proposé le 22/11), réserve de nouveau **vide**.
+Sources : guide d'entretien Akena (lames verticales par neige et gel, aucune manœuvre
+sous 3 °C) et notice Profils Systèmes 414PE (antigel intégré, lames à 90° sous 5 °C,
+capteur externe de température), chiffres attribués à chaque fabricant, aucun prix.
+Maillage 4 bis : liens depuis `entretien-aluminium-pergola-veranda-revision-automne`
+(paragraphe « Les lames orientables ») et `fermer-pergola-bioclimatique-hiver-rideau-verre`
+(« Ce qu'on gagne vraiment »). Images : cover et figures 1 à 3 Pexels (15008617,
+36225111, 15673839, 35382726), phénomène sur du métal, légendées « pas une pergola » ;
+figure 4 chantier maison de Saint-Pey-de-Castets (toiture en panneaux, pas de lames).
+**Aucune photo de pergola à lames sous le givre ou la neige** : à photographier chez
+un client cet hiver. Prochain article : **bois**.
 
 **Run du 26/11/2026 : publié par une autre session.** Commit `42b250b` (26/11, 08:17),
 article préparé le 22/11 et redaté au 26/11. Pendant ce temps, la session planifiée

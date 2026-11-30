@@ -2351,7 +2351,15 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-11-26 | publié  | Extension bois dans le Libournais : ce que le nouveau PLUi change à votre projet | plui-libournais-extension-bois |
 | 2026-11-30 | publié  | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
 
-**Run du 28/11/2026, publié le 30/11 après validation de David (redaté au 30/11).** Test de cadence
+**Run du 28/11/2026, publié le 30/11 après validation de David (redaté au 30/11).** Commit
+`e6157f4`, version Cloudflare `cc7a96d3`, **200 confirmé trois fois**. **IndexNow 200.
+Search Console : « Indexation demandée » vue à l'écran.** ⚠️ **Le compte qui a accès
+à la propriété est désormais `/u/3/`, plus `/u/1/`** : `/u/0/`, `/u/1/` et `/u/2/`
+renvoient « vous n'avez pas accès à cette propriété » (autres comptes Google du
+Chrome). URL qui marche au 30/11 :
+`https://search.google.com/u/3/search-console?resource_id=https%3A%2F%2Flesprit-bois.fr%2F`,
+puis clic dans le champ d'inspection en haut. Si `/u/3/` échoue à son tour, essayer
+les indices suivants avant de conclure à une perte d'accès. Test de cadence
 passé sur la version commitée (dernière entrée : 26/11). Le 26/11 étant bois, sujet
 aluminium : seul angle de la réserve (proposé le 22/11), réserve de nouveau **vide**.
 Sources : guide d'entretien Akena (lames verticales par neige et gel, aucune manœuvre

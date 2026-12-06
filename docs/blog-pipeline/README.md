@@ -2350,9 +2350,13 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-11-22 | publié  | Une pergola devant la baie vitrée : la maison sera-t-elle plus sombre en hiver ? | pergola-baie-vitree-lumiere-hiver |
 | 2026-11-26 | publié  | Extension bois dans le Libournais : ce que le nouveau PLUi change à votre projet | plui-libournais-extension-bois |
 | 2026-11-30 | publié  | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
-| 2026-12-06 | préparé | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
+| 2026-12-06 | publié  | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
 
-**Run du 06/12/2026 : préparé, en attente de la relecture de David.** Test de cadence
+**Run du 06/12/2026 : publié après validation de David.** Commit `3373349`, version
+Cloudflare `6488187e`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
+« Indexation demandée » vue à l'écran** (`/u/3/` fonctionne toujours ; le lien direct
+`/u/3/search-console/inspect?...` renvoie un 404 Google, passer par la vue d'ensemble
+puis le champ d'inspection en haut). Test de cadence
 passé sur la version commitée (dernière entrée : 30/11). Brouillon rédigé le 02/12, resté
 non commité sans images, repris et redaté au 06/12 (`blog.ts`, hero, JSON-LD). Le 30/11
 étant aluminium, sujet **bois**. Sources : ADEME (principe masse-ressort-masse) et

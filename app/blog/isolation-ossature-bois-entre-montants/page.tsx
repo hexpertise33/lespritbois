@@ -453,7 +453,11 @@ export default function ArticleIsolationOssatureBoisPage() {
                 Les trois familles isolent, et elles isolent bien. Ce qui les sépare n&apos;est presque jamais la
                 performance annoncée sur la fiche produit, que les fabricants ajustent en jouant sur l&apos;épaisseur.
                 Ce qui les sépare, c&apos;est la densité, la façon dont elles se posent, et ce qu&apos;elles font de
-                l&apos;humidité et de la chaleur d&apos;été.
+                l&apos;humidité et de la chaleur d&apos;été. La densité compte aussi pour{' '}
+                <a href="/blog/extension-ossature-bois-bruit-acoustique" className={lienInterne}>
+                  l&apos;isolation acoustique d&apos;une extension en ossature bois
+                </a>
+                .
               </p>
               <div className="overflow-x-auto rounded-2xl border border-surface-variant shadow-sm">
                 <table className="w-full border-collapse text-body-md">

@@ -2350,6 +2350,22 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-11-22 | publié  | Une pergola devant la baie vitrée : la maison sera-t-elle plus sombre en hiver ? | pergola-baie-vitree-lumiere-hiver |
 | 2026-11-26 | publié  | Extension bois dans le Libournais : ce que le nouveau PLUi change à votre projet | plui-libournais-extension-bois |
 | 2026-11-30 | publié  | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
+| 2026-12-06 | préparé | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
+
+**Run du 06/12/2026 : préparé, en attente de la relecture de David.** Test de cadence
+passé sur la version commitée (dernière entrée : 30/11). Brouillon rédigé le 02/12, resté
+non commité sans images, repris et redaté au 06/12 (`blog.ts`, hero, JSON-LD). Le 30/11
+étant aluminium, sujet **bois**. Sources : ADEME (principe masse-ressort-masse) et
+CODIFAB/FCBA (bruits d'impact en basses fréquences sur planchers bois légers) ; aucun
+chiffre de performance, aucun seuil ; réglementation acoustique formulée prudemment
+(attestation hors maison individuelle isolée). Maillage 4 bis : liens depuis
+`surelevation-ossature-bois-maison` (plancher haut devenu plancher bas du nouvel étage) et
+`isolation-ossature-bois-entre-montants` (« ce qui les sépare vraiment », la densité).
+Images : cover chantier maison (extension bardage douglas, déjà employée en figure
+ailleurs mais cover d'aucun article), trois figures chantiers maison (Saint-Martin-du-Bois,
+solivage d'extension de plain-pied, surélévation du Pyla), une Pexels 7587867 (chambre,
+sans géolocalisation). **Aucune photo de fibre de bois entre montants ni de plancher
+d'étage en chantier** : à photographier. Prochain article : **aluminium**.
 
 **Run du 28/11/2026, publié le 30/11 après validation de David (redaté au 30/11).** Commit
 `e6157f4`, version Cloudflare `cc7a96d3`, **200 confirmé trois fois**. **IndexNow 200.

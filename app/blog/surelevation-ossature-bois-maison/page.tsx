@@ -398,7 +398,12 @@ export default function ArticleSurelevationOssatureBoisPage() {
                   Une surélévation ajoute un poids permanent en haut d&apos;une maison qui n&apos;a pas forcément été
                   conçue pour le recevoir, et ce poids doit redescendre sans rupture jusqu&apos;au sol.
                 </strong>{' '}
-                Il traverse d&apos;abord le plancher haut existant, qui devient le plancher bas du nouvel étage, puis les
+                Il traverse d&apos;abord le plancher haut existant, qui devient le plancher bas du nouvel étage (et
+                le premier enjeu de{' '}
+                <a href="/blog/extension-ossature-bois-bruit-acoustique" className={lienInterne}>
+                  confort acoustique entre les deux niveaux d&apos;une ossature bois
+                </a>
+                ), puis les
                 murs porteurs et les refends, puis les chaînages, puis les fondations, puis le sol lui-même. Si un seul
                 de ces maillons ne suit pas, ce n&apos;est pas le projet qui s&apos;adapte, c&apos;est le maillon
                 qu&apos;il faut renforcer, et un renfort de structure coûte parfois plus cher que l&apos;étage gagné.

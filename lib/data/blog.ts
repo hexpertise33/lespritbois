@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'extension-ossature-bois-bruit-acoustique',
+    titre: 'Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique',
+    extrait:
+      "Contre les bruits extérieurs, un mur à ossature bois bien conçu fonctionne en masse-ressort-masse et fait très bien son travail ; son vrai point faible, ce sont les bruits de pas sur un plancher bois léger. Menuiseries, toiture et pluie, plancher d'étage et questions à poser avant de signer : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-06',
+    categorie: 'Guide · Ossature bois',
+    image: '/images/chantiers/extension-ossature-bois-bardage-douglas-maison-pierre-gironde.webp',
+    imageLargeur: 1400,
+    imageHauteur: 923,
+  },
+  {
     slug: 'pergola-bioclimatique-gel-neige-lames',
     titre: 'Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer',
     extrait:

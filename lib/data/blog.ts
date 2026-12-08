@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'pergola-bioclimatique-kit-ou-sur-mesure',
+    titre: 'Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas',
+    extrait:
+      "Une pergola bioclimatique en kit convient si elle est autoportante, de format standard, posée sur une dalle saine dans un jardin abrité et montée par deux bricoleurs aguerris. Dès qu'elle s'adosse à la façade, sort des cotes catalogue, affronte le vent ou se pose sur une terrasse bois, le sur-mesure posé par un artisan s'impose : le verdict d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-08',
+    categorie: 'Guide · Pergolas aluminium',
+    image: '/images/blog/pergola-bioclimatique-kit-ou-sur-mesure/pergola-bioclimatique-lames-orientables-terrasse-dallee.webp',
+    imageLargeur: 1200,
+    imageHauteur: 646,
+  },
+  {
     slug: 'extension-ossature-bois-bruit-acoustique',
     titre: 'Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique',
     extrait:

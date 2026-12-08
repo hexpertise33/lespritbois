@@ -352,7 +352,8 @@ export default function ArticleComparerDevisPergolaPage() {
                 à peine un quart de l&apos;ouvrage. Elle ne dit rien du sol sur lequel les poteaux vont reposer, rien de
                 la distance qu&apos;ils doivent franchir sans appui, rien de ce que devient l&apos;eau une fois les lames
                 fermées, rien de la façon dont la structure vient se marier à la façade. Or c&apos;est là, et pas dans le
-                catalogue, que se logent les milliers d&apos;euros d&apos;écart.
+                catalogue, que se logent les milliers d&apos;euros d&apos;écart. C&apos;est d&apos;ailleurs ce qui sépare{' '}
+                <a href="/blog/pergola-bioclimatique-kit-ou-sur-mesure" className={lienInterne}>une pergola bioclimatique en kit d&apos;une pergola posée sur mesure</a>.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 Nous voyons régulièrement arriver trois documents très différents dans leur forme : un devis

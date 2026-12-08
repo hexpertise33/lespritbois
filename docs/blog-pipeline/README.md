@@ -2351,6 +2351,7 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-11-26 | publié  | Extension bois dans le Libournais : ce que le nouveau PLUi change à votre projet | plui-libournais-extension-bois |
 | 2026-11-30 | publié  | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
 | 2026-12-06 | publié  | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
+| 2026-12-08 | publié  | Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas | pergola-bioclimatique-kit-ou-sur-mesure |
 
 **Run du 06/12/2026 : publié après validation de David.** Commit `3373349`, version
 Cloudflare `6488187e`, **200 confirmé trois fois**. **IndexNow 200. Search Console :

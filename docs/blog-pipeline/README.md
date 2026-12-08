@@ -2353,6 +2353,19 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-06 | publié  | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
 | 2026-12-08 | publié  | Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas | pergola-bioclimatique-kit-ou-sur-mesure |
 
+**Run du 08/12/2026 : publié après validation de David.** Commit `2c4212d`, version
+Cloudflare `ba8aa8e7`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
+« Indexation demandée » vue à l'écran** (`/u/3/`, vue d'ensemble puis champ
+d'inspection en haut). Test de cadence passé sur la version commitée (dernière
+entrée : 06/12). Article préparé par le run de 8h et resté en attente ; repris tel
+quel le soir (déjà daté du 08/12) et validé dans une seconde session. Le 06/12 étant
+bois, sujet **aluminium**. Aucun prix, aucune durée de garantie, aucun DTU :
+formulation qualitative. Maillage 4 bis : liens depuis `comparer-devis-pergola-postes-prix`
+et `pergola-bioclimatique-aluminium-guide`. Images : cover et pied de poteau Unsplash
+(Tile Merchant Ireland, probablement la même prise de vue), deux Pexels (notice de
+montage, lames en contre-plongée), une photo chantier maison (Saint-Pey-de-Castets).
+Prochain article : **bois** (deux alu sur les trois dernières publications).
+
 **Run du 06/12/2026 : publié après validation de David.** Commit `3373349`, version
 Cloudflare `6488187e`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
 « Indexation demandée » vue à l'écran** (`/u/3/` fonctionne toujours ; le lien direct

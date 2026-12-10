@@ -2354,6 +2354,23 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-08 | publié  | Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas | pergola-bioclimatique-kit-ou-sur-mesure |
 | 2026-12-10 | publié  | Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter | humidite-condensation-abri-jardin-bois |
 
+**Run du 10/12/2026 : publié après validation de David.** Commit `8dddad2`, version
+Cloudflare `6680cc75`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
+« Indexation demandée » vue à l'écran** (`/u/3/`, vue d'ensemble puis champ
+d'inspection en haut). Test de cadence passé sur la version commitée (dernière
+entrée : 08/12). Le 08/12 étant alu, sujet **bois** : condensation dans un abri de
+jardin, trou mesuré (aucun article abri ne parlait de condensation). Sources : FFB
+(bac acier sur local mal isolé) et fiche AQC C07 (condensation en sous-face des
+couvertures métalliques) ; aucun chiffre, aucune pente, aucun DTU, aucun prix.
+Maillage 4 bis : liens depuis `fondation-abri-jardin-bois-dalle-plots` (« le bois ne
+supporte pas de rester humide ») et `abri-jardin-bois-kit-ou-sur-mesure` (« les
+hivers sont humides »). Images : cover Pexels 14660992 (abri moussu dans le
+brouillard, non géolocalisé), figure bac acier = chantier maison
+`garages-abris/couverture-bac-acier-pose-2.webp` légendé « en Gironde » (la page
+gamme le situe à La Teste, non attesté), trois Pexels (27421510, 15023592,
+32936636). **Aucune photo de gouttes sous une tôle d'abri** : à photographier chez
+un client cet hiver. Prochain article : **aluminium**.
+
 **Run du 08/12/2026 : publié après validation de David.** Commit `2c4212d`, version
 Cloudflare `ba8aa8e7`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
 « Indexation demandée » vue à l'écran** (`/u/3/`, vue d'ensemble puis champ

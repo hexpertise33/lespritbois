@@ -2352,6 +2352,7 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-11-30 | publié  | Pergola bioclimatique et gel : pourquoi vos lames bougent seules, et pourquoi ne pas les forcer | pergola-bioclimatique-gel-neige-lames |
 | 2026-12-06 | publié  | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
 | 2026-12-08 | publié  | Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas | pergola-bioclimatique-kit-ou-sur-mesure |
+| 2026-12-10 | publié  | Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter | humidite-condensation-abri-jardin-bois |
 
 **Run du 08/12/2026 : publié après validation de David.** Commit `2c4212d`, version
 Cloudflare `ba8aa8e7`, **200 confirmé trois fois**. **IndexNow 200. Search Console :

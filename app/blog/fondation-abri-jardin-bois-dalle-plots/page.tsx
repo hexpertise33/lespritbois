@@ -304,7 +304,12 @@ export default function ArticleFondationAbriJardinBoisPage() {
                 <strong className="text-primary font-semibold">
                   Le bois supporte très bien la pluie s&apos;il sèche ensuite ; il ne supporte pas de rester humide.
                 </strong>{' '}
-                Or le pied d&apos;un abri posé trop bas, sur une terre qui garde l&apos;eau, ne sèche jamais.
+                Or le pied d&apos;un abri posé trop bas, sur une terre qui garde l&apos;eau, ne sèche jamais, et cette
+                eau finit aussi dans l&apos;air de l&apos;abri : c&apos;est elle qu&apos;on retrouve en{' '}
+                <a href="/blog/humidite-condensation-abri-jardin-bois" className={lienInterne}>
+                  condensation sous le toit de l&apos;abri de jardin en hiver
+                </a>
+                .
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-6">
                 Une essence durable et un traitement adapté à l&apos;exposition (les classes d&apos;emploi du bois sont

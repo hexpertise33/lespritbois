@@ -617,8 +617,11 @@ export default function ArticleAbriJardinBoisPage() {
               </h2>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 En Gironde, l&apos;implantation fait souvent plus pour la durée de vie que le prix d&apos;achat. Nos sols
-                argileux gonflent et se rétractent, les hivers sont humides, et un abri posé à même la terre pompe
-                l&apos;eau par capillarité. Quatre points guident nos poses :
+                argileux gonflent et se rétractent, les hivers sont humides (assez pour faire{' '}
+                <a href="/blog/humidite-condensation-abri-jardin-bois" className={lienInterne}>
+                  goutter de condensation le toit d&apos;un abri mal ventilé
+                </a>
+                ), et un abri posé à même la terre pompe l&apos;eau par capillarité. Quatre points guident nos poses :
               </p>
               <ul className="space-y-3 mb-5">
                 {[

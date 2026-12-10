@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'humidite-condensation-abri-jardin-bois',
+    titre: "Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter",
+    extrait:
+      "Des gouttes qui tombent du toit de l'abri un matin d'hiver, c'est presque toujours de la condensation, pas une fuite : l'air humide venu du sol et de ce qu'on range se condense sur la face froide du toit, surtout sous un bac acier sans régulateur. Couper les apports, ventiler bas et haut et traiter le toit règlent le problème, bien mieux que fermer ou isoler l'abri : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-10',
+    categorie: 'Guide · Abri de jardin',
+    image: '/images/blog/humidite-condensation-abri-jardin-bois/abri-bois-brouillard-automne-toit-moussu.webp',
+    imageLargeur: 1200,
+    imageHauteur: 800,
+  },
+  {
     slug: 'pergola-bioclimatique-kit-ou-sur-mesure',
     titre: 'Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas',
     extrait:

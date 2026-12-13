@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'pergola-bioclimatique-fuite-eau-lames',
+    titre: "Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer",
+    extrait:
+      "De l'eau sous une pergola bioclimatique lames fermées a presque toujours une cause identifiable : lames qui ne ferment plus complètement, chéneau encombré de feuilles, raccord à la façade, joint sorti, ou simple condensation un matin froid. Où tombe l'eau et quand elle tombe désignent la cause, et la plupart se règlent sans changer la pergola : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-13',
+    categorie: 'Guide · Pergolas aluminium',
+    image: '/images/blog/pergola-bioclimatique-fuite-eau-lames/pergola-bioclimatique-lames-fermees-ciel-gris.webp',
+    imageLargeur: 1200,
+    imageHauteur: 646,
+  },
+  {
     slug: 'humidite-condensation-abri-jardin-bois',
     titre: "Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter",
     extrait:

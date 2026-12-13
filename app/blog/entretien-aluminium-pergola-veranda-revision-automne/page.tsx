@@ -673,7 +673,12 @@ export default function ArticleEntretienAluminiumPage() {
                 condensation est généralisée, apparaît par temps froid sur les parties les plus froides des profilés ou
                 du vitrage, et se règle par la ventilation et la maîtrise de l&apos;humidité intérieure : une véranda se
                 ventile aussi en hiver. L&apos;infiltration, elle, est localisée, se déclenche après une pluie, souvent
-                avec du vent, et laisse une trace qui sèche en auréole. Le sujet de l&apos;isolation et du confort
+                avec du vent, et laisse une trace qui sèche en auréole ; sous une pergola à lames, la même lecture sert
+                à{' '}
+                <a href="/blog/pergola-bioclimatique-fuite-eau-lames" className={lienInterne}>
+                  trouver d&apos;où vient l&apos;eau d&apos;une pergola bioclimatique qui fuit
+                </a>
+                . Le sujet de l&apos;isolation et du confort
                 thermique d&apos;une véranda est traité à part dans{' '}
                 <a href="/blog/veranda-aluminium-isolation-urbanisme-budget" className={lienInterne}>
                   notre guide véranda aluminium

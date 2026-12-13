@@ -2353,6 +2353,19 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-06 | publié  | Extension en ossature bois : est-ce que ça résonne ? Ce qui fait le vrai confort acoustique | extension-ossature-bois-bruit-acoustique |
 | 2026-12-08 | publié  | Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas | pergola-bioclimatique-kit-ou-sur-mesure |
 | 2026-12-10 | publié  | Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter | humidite-condensation-abri-jardin-bois |
+| 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
+
+**Run du 13/12/2026 : reprise de la page préparée le 12/12, non commitée.** Test de
+cadence sur la version commitée : dernière entrée 10/12, rien le 12 ni le 13. Page
+redatée au 13/12 (hero, JSON-LD, entrée `blog.ts`, qui manquait). Sujet **alu**
+après l'abri bois du 10/12. Aucun chiffre, aucune durée de garantie, aucun DTU.
+Maillage 4 bis : liens depuis `evacuation-eaux-pluviales-pergola-carport` (chéneau
+qui déborde) et `entretien-aluminium-pergola-veranda-revision-automne` (infiltration
+ou condensation). Images : cover Unsplash Tile Merchant Ireland (recadrage inédit),
+sous-face de lames Wikimedia CC BY-SA 4.0 (AgostiniJulien), gouttière Unsplash
+(MChe Lee), condensation Pexels (jaralol), deux photos chantier maison
+Saint-Pey-de-Castets (toiture fixe, légendées comme telles). **Aucune photo maison de
+lames orientables qui gouttent** : à photographier.
 
 **Run du 10/12/2026 : publié après validation de David.** Commit `8dddad2`, version
 Cloudflare `6680cc75`, **200 confirmé trois fois**. **IndexNow 200. Search Console :

@@ -443,7 +443,12 @@ export default function ArticleEvacuationEauxPluvialesPage() {
                 périphériques forment des chéneaux, les traverses conduisent l&apos;eau vers les angles, et un ou
                 plusieurs poteaux évidés font office de descente. Rien ne pend, aucune gouttière rapportée ne vient
                 casser la ligne de l&apos;ouvrage, et l&apos;eau circule à l&apos;abri du gel et des feuilles sur tout
-                son trajet aérien.
+                son trajet aérien, tant que les chéneaux restent dégagés : un chéneau plein qui déborde est la cause la
+                plus fréquente d&apos;une{' '}
+                <a href="/blog/pergola-bioclimatique-fuite-eau-lames" className={lienInterne}>
+                  pergola bioclimatique qui semble fuir entre ses lames
+                </a>
+                .
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 Mais il faut regarder où ce dispositif s&apos;achève.{' '}

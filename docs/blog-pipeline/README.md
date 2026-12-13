@@ -2355,7 +2355,10 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-10 | publié  | Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter | humidite-condensation-abri-jardin-bois |
 | 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
 
-**Run du 13/12/2026 : reprise de la page préparée le 12/12, non commitée.** Test de
+**Run du 13/12/2026 : publié après validation de David.** Commit `24df37b`, version
+Cloudflare `ea71fca4`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
+« Indexation demandée » vue à l'écran** (`/u/3/`, vue d'ensemble puis champ
+d'inspection en haut). Page reprise de la préparation du 12/12, non commitée. Test de
 cadence sur la version commitée : dernière entrée 10/12, rien le 12 ni le 13. Page
 redatée au 13/12 (hero, JSON-LD, entrée `blog.ts`, qui manquait). Sujet **alu**
 après l'abri bois du 10/12. Aucun chiffre, aucune durée de garantie, aucun DTU.

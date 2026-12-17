@@ -2356,6 +2356,27 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
 | 2026-12-17 | publié  | Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment | terrasse-bois-glissante-hiver |
 
+**Run du 15/12/2026, publié le 17/12 après validation de David (redaté au 17/12).**
+Commit `7c1d04e`, poussé et déployé par une **autre session** à partir des fichiers
+préparés par ce run : la session de préparation n'a pas lancé `publier-article.sh`,
+le travail était déjà fait à son « oui ». **200 confirmé trois fois** (article, et les
+deux articles maillés), `datePublished` servi = `2026-12-17`. **IndexNow 200. Search
+Console : « Indexation demandée » vue à l'écran** (`/u/3/`, vue d'ensemble puis champ
+d'inspection en haut). Test de cadence sur la version commitée : dernière entrée 13/12.
+Le 13/12 étant alu, sujet **bois** ; réserve vide, trou mesuré (« glissant » absent des
+66 articles). Source unique : fiche CODIFAB du 24/12/2024, étude FCBA de novembre 2024
+financée par le CODIFAB et France Bois Forêt (classement de glissance identique pour
+les lames lisses, rainurées ou bombées, en pin, chêne et ipé, selon NF EN 16165 ;
+meilleur classement pour les lames à inserts résine). L'étude ne traite pas des mousses :
+le lien avec l'encrassement est écrit comme un raisonnement d'artisan. Aucun code PN/PC,
+aucun prix, aucune marque, aucun biocide. Maillage 4 bis : liens depuis
+`plage-piscine-bois-essences-pose` (passage antidérapance) et
+`traiter-bois-exterieur-avant-hiver` (« dépôts verts »). Images : cover Pexels 19202489
+(Lora Rikky, ponton moussu, non géolocalisée), Pexels 9996209 (Nika Alekseeva, feuilles
+mortes), deux photos maison (plage ipé de Moulon, marche de terrasse en pin « en
+Gironde »). **Aucune photo de brosse sur une lame mouillée** : figure retirée, à
+photographier. Prochain article : **aluminium**.
+
 **Run du 13/12/2026 : publié après validation de David.** Commit `24df37b`, version
 Cloudflare `ea71fca4`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
 « Indexation demandée » vue à l'écran** (`/u/3/`, vue d'ensemble puis champ

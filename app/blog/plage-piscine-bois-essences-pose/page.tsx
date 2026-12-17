@@ -488,7 +488,12 @@ export default function ArticlePlagePiscineBoisPage() {
                 une évacuation d&apos;eau irréprochable. Une surface brossée conserve un relief fin qui accroche le
                 pied sans creuser de gorges ; une lame lisse bien réglée, avec un jeu régulier et une pente qui écarte
                 l&apos;eau du bassin, ne garde pas de film d&apos;eau en surface. L&apos;adhérence vient de là : de
-                l&apos;eau qui part vite et d&apos;une surface propre, pas de la profondeur des cannelures.
+                l&apos;eau qui part vite et d&apos;une surface propre, pas de la profondeur des cannelures. C&apos;est
+                aussi ce qui explique{' '}
+                <a href="/blog/terrasse-bois-glissante-hiver" className={lienInterne}>
+                  pourquoi une terrasse en bois devient glissante en hiver
+                </a>
+                .
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 Deuxième sujet, très concret en Gironde :{' '}

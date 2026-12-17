@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'terrasse-bois-glissante-hiver',
+    titre: "Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment",
+    extrait:
+      "Sur une terrasse en bois, ce qui glisse en hiver n'est presque jamais le bois lui-même mais le film d'algues, les mousses et les feuilles décomposées qui s'installent là où l'eau ne sèche plus. Le profil des lames compte moins qu'on le croit, l'entretien, l'exposition et l'écoulement de l'eau bien davantage : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-17',
+    categorie: 'Guide · Terrasses bois',
+    image: '/images/blog/terrasse-bois-glissante-hiver/platelage-bois-mousse-verte-humide-automne.webp',
+    imageLargeur: 1200,
+    imageHauteur: 800,
+  },
+  {
     slug: 'pergola-bioclimatique-fuite-eau-lames',
     titre: "Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer",
     extrait:

@@ -490,8 +490,11 @@ export default function ArticleTraiterBoisAvantHiverPage() {
                 sur tout ce qu&apos;on peut lire ailleurs, y compris ici.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant">
-                Dernier point, valable toute l&apos;année : on ne traite jamais un bois sale. Mousses, dépôts verts,
-                pollens, résidus gras d&apos;un barbecue, tout ce qui reste sous le produit y reste durablement, et la
+                Dernier point, valable toute l&apos;année : on ne traite jamais un bois sale. Mousses,{' '}
+                <a href="/blog/terrasse-bois-glissante-hiver" className={lienInterne}>
+                  dépôts verts qui rendent une terrasse glissante
+                </a>
+                , pollens, résidus gras d&apos;un barbecue, tout ce qui reste sous le produit y reste durablement, et la
                 mousse recouverte continue de travailler à l&apos;abri. Nettoyage doux d&apos;abord, séchage complet
                 ensuite, produit en dernier. Et si l&apos;ouvrage sort d&apos;un été de plein soleil, notre guide de{' '}
                 <a href="/blog/proteger-terrasse-bois-canicule-entretien-ete" className={lienInterne}>

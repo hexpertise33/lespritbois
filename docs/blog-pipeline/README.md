@@ -2354,6 +2354,7 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-08 | publié  | Pergola bioclimatique en kit ou sur mesure : ce que le prix affiché ne dit pas | pergola-bioclimatique-kit-ou-sur-mesure |
 | 2026-12-10 | publié  | Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter | humidite-condensation-abri-jardin-bois |
 | 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
+| 2026-12-17 | publié  | Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment | terrasse-bois-glissante-hiver |
 
 **Run du 13/12/2026 : publié après validation de David.** Commit `24df37b`, version
 Cloudflare `ea71fca4`, **200 confirmé trois fois**. **IndexNow 200. Search Console :
@@ -2770,6 +2771,12 @@ humidimètre Wikimedia Commons (Hrco, **CC BY-SA 4.0**, crédit dans la légende
 le suivant devrait prendre un sujet **aluminium**.
 
 ## Idées de sujets en réserve
+
+📌 **Brouillon bois prêt à reprendre (16/12/2026)** : « Fenêtres et baies d'une
+extension en ossature bois », texte rédigé et sourcé, images à sourcer. Rangé
+dans `docs/blog-pipeline/brouillons/fenetre-baie-extension-ossature-bois-pose/`,
+hors de `app/` pour ne pas casser le build. Mode d'emploi dans son `NOTE.md`. À
+servir sur le prochain créneau **bois**.
 
 **Élargissement du 29/07/2026 — l'aluminium entre dans la routine.** Le magasin
 vend et pose le bois **et** l'aluminium (les pages `/pergolas` et `/carports` le

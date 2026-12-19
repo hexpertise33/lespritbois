@@ -700,7 +700,11 @@ export default function ArticleIsolationOssatureBoisPage() {
                 Ce qu&apos;il faut entendre derrière ce vocabulaire technique est simple et un peu cruel : le défaut ne
                 se situe presque jamais au milieu du lé de membrane, qui est étanche par construction.{' '}
                 <strong className="text-primary font-semibold">Il se situe aux jonctions</strong> : recouvrements entre
-                lés, angles de murs, jonction avec le plancher et avec la toiture, pourtour des menuiseries, et surtout
+                lés, angles de murs, jonction avec le plancher et avec la toiture,{' '}
+                <a href="/blog/fenetre-baie-extension-ossature-bois-pose" className={lienInterne}>
+                  pourtour des fenêtres et des baies
+                </a>
+                , et surtout
                 chaque traversée, gaine électrique, tuyau, conduit de ventilation. Un mur très bien isolé avec une
                 douzaine de percements non repris se comporte moins bien qu&apos;un mur ordinaire soigneusement fermé.
                 Adhésifs et manchons prévus pour cet usage, pas du ruban de bricolage : c&apos;est là que se joue la

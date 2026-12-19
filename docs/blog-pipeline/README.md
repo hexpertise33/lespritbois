@@ -2355,6 +2355,7 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-10 | publié  | Humidité dans un abri de jardin en bois : d'où vient la condensation, et comment l'éviter | humidite-condensation-abri-jardin-bois |
 | 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
 | 2026-12-17 | publié  | Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment | terrasse-bois-glissante-hiver |
+| 2026-12-19 | publié  | Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches | fenetre-baie-extension-ossature-bois-pose |
 
 **Run du 15/12/2026, publié le 17/12 après validation de David (redaté au 17/12).**
 Commit `7c1d04e`, poussé et déployé par une **autre session** à partir des fichiers
@@ -2793,11 +2794,11 @@ le suivant devrait prendre un sujet **aluminium**.
 
 ## Idées de sujets en réserve
 
-📌 **Brouillon bois prêt à reprendre (16/12/2026)** : « Fenêtres et baies d'une
-extension en ossature bois », texte rédigé et sourcé, images à sourcer. Rangé
-dans `docs/blog-pipeline/brouillons/fenetre-baie-extension-ossature-bois-pose/`,
-hors de `app/` pour ne pas casser le build. Mode d'emploi dans son `NOTE.md`. À
-servir sur le prochain créneau **bois**.
+✅ ~~**Brouillon bois prêt à reprendre (16/12/2026)**~~ : « Fenêtres et baies
+d'une extension en ossature bois », repris par le run du 19/12/2026 et publié
+sous `fenetre-baie-extension-ossature-bois-pose`. Le dossier `brouillons/` peut
+être supprimé. ⚠️ Deux articles bois d'affilée (17/12 terrasse, 19/12 ossature) :
+**le prochain créneau doit être aluminium**.
 
 **Élargissement du 29/07/2026 — l'aluminium entre dans la routine.** Le magasin
 vend et pose le bois **et** l'aluminium (les pages `/pergolas` et `/carports` le

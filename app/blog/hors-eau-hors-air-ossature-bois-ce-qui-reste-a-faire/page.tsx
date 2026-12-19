@@ -358,7 +358,11 @@ export default function ArticleHorsEauHorsAirPage() {
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 <strong className="text-primary font-semibold">Hors d&apos;air</strong>, c&apos;est le moment où
                 l&apos;enveloppe se referme sur les côtés. Pare-pluie, lame d&apos;air ventilée et bardage habillent les
-                murs, les menuiseries extérieures sont posées et vitrées, les portes et les seuils sont montés,
+                murs,{' '}
+                <a href="/blog/fenetre-baie-extension-ossature-bois-pose" className={lienInterne}>
+                  les menuiseries extérieures sont posées, vitrées et raccordées aux membranes
+                </a>
+                , les portes et les seuils sont montés,
                 l&apos;isolation est en place et le frein-vapeur est continu, adhésifs et manchons compris. À partir de
                 là, on peut chauffer le volume, le faire sécher, et y stocker du matériel sans le voir partir.
               </p>

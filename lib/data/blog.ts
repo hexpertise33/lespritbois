@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'fenetre-baie-extension-ossature-bois-pose',
+    titre: "Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches",
+    extrait:
+      "Dans une extension en ossature bois, la fenêtre se pose à un endroit précis de l'épaisseur du mur (applique intérieure, tunnel, feuillure ou applique extérieure), choisi au plan de l'ossature avant de commander les menuiseries : c'est lui qui décide de la continuité de l'isolant, du frein-vapeur et du pare-pluie. Appui, bavette, linteau des grandes baies et choix bois, aluminium ou PVC : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-19',
+    categorie: 'Guide · Ossature bois',
+    image: '/images/blog/extension-ossature-bois-prix-m2/extension-ossature-bois-baie-vitree-libourne.jpg',
+    imageLargeur: 1200,
+    imageHauteur: 900,
+  },
+  {
     slug: 'terrasse-bois-glissante-hiver',
     titre: "Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment",
     extrait:

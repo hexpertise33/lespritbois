@@ -186,8 +186,26 @@ préfixe. `&authuser=sasecotoit@gmail.com` marche aussi et redirige vers `/u/1/`
 ✅ **L'adresse qui marche, à recopier telle quelle :**
 
 ```
-https://search.google.com/u/1/search-console?resource_id=https%3A%2F%2Flesprit-bois.fr%2F
+https://search.google.com/search-console?resource_id=https%3A%2F%2Flesprit-bois.fr%2F&authuser=sasecotoit@gmail.com
 ```
+
+⚠️ **19/12/2026 : `/u/1/` ne pointe plus vers `sasecotoit@gmail.com`** (écran
+« Désolé, vous n'avez pas accès », autre compte connecté). Le compte est passé en
+`/u/8/`, et son rang peut encore changer. Passer **toujours** par
+`&authuser=sasecotoit@gmail.com`, qui redirige vers le bon rang, plutôt que par
+un `/u/N/` codé en dur. Dans les consignes plus bas, lire `/u/1/` comme « le rang
+de sasecotoit ».
+
+**Run du 19/12/2026 : publié après validation de David.** Brouillon du 16/12
+(`fenetre-baie-extension-ossature-bois-pose`) repris, redaté au 19/12, phrase
+« nous n'en vendons pas » retirée (le magasin vend de l'aluminium). Commit
+`c42e299`, version Cloudflare `885bdfd4-4195-482c-9d69-0a614a3e6649`, 200 × 3,
+IndexNow 200, **« Indexation demandée » vue à l'écran**. Cover = chantier maison
+de Génissac déjà vu dans le corps de cinq pages (pas de recadrage possible avec
+`image-blog.sh`, qui n'accepte qu'une URL), figure 3 Pexels 34075580. Liens
+rétroactifs depuis `isolation-ossature-bois-entre-montants` et
+`hors-eau-hors-air-ossature-bois-ce-qui-reste-a-faire`. **Prochain créneau :
+aluminium.**
 
 ⚠️ **L'inspection d'URL ne se construit pas à la main.** Passer l'URL de la page
 dans `&id=` renvoie un 404 : vérifié le 25/08, puis **re-vérifié le 01/09 avec le

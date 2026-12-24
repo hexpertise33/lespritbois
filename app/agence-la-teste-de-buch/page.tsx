@@ -26,7 +26,34 @@ export const metadata: Metadata = buildMetadata({
   ville: 'La Teste-de-Buch',
 });
 
-const jsonld = {
+/* FAQ propre à l'agence : volontairement complémentaire de celle du hub
+   /bassin-arcachon, qui traite le vent, le sel et les sites classés. Ici, les
+   questions pratiques que pose un bureau pas encore ouvert. */
+const FAQ = [
+  {
+    q: "Faut-il attendre l'ouverture de l'agence pour vous confier un projet ?",
+    r: `Non. Nous travaillons déjà sur le Bassin : rendez-vous chez vous, relevés et chantiers, sur toutes les communes. L'agence de ${AGENCE_LA_TESTE.ouverture} ne marque pas notre arrivée, elle rapproche une activité qui existe. Le relevé et le devis sont gratuits, déplacement compris, aujourd'hui comme après l'ouverture.`,
+  },
+  {
+    q: 'Où seront fabriqués les ouvrages posés sur le Bassin ?',
+    r: "À notre atelier des Billaux, près de Libourne, comme aujourd'hui. L'ossature y est taillée et assemblée à blanc avant d'être levée chez vous en quelques jours. L'agence est un bureau : elle rapproche les rendez-vous et le suivi de chantier, elle ne déplace pas l'atelier.",
+  },
+  {
+    q: 'Avez-vous déjà posé des ouvrages sur le Bassin ?',
+    r: "Oui. Au Pyla-sur-Mer, sur la commune de La Teste-de-Buch, nous avons ajouté un étage entier en ossature bois à une maison, posé le bardage, refait l'étanchéité de la toiture-terrasse qui entoure le nouvel étage, puis couvert cette terrasse de dalles sur plots. C'est notre référence la plus parlante sur le secteur, et elle est racontée en détail dans nos réalisations.",
+  },
+  {
+    q: 'Quelles communes du Bassin desservez-vous ?',
+    r: "La Teste-de-Buch, Arcachon, Gujan-Mestras, Le Teich, Biganos, Audenge, Andernos-les-Bains et jusqu'au Cap-Ferret. Si votre commune n'est pas dans cette liste, appelez-nous : nous intervenons dans toute la Gironde, et l'agence ne réduit pas ce périmètre.",
+  },
+  {
+    q: "L'agence aura-t-elle ses propres horaires et son propre numéro ?",
+    r: `Ils seront communiqués à l'ouverture, en ${AGENCE_LA_TESTE.ouverture}. D'ici là, un seul numéro, celui de l'entreprise, et un rendez-vous chez vous plutôt qu'au bureau : c'est de toute façon sur place que se décide un projet.`,
+  },
+];
+
+const jsonld = [
+  {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
@@ -44,7 +71,17 @@ const jsonld = {
       item: `https://lesprit-bois.fr${AGENCE_LA_TESTE.slug}`,
     },
   ],
-};
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQ.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.r },
+    })),
+  },
+];
 
 const carte = 'bg-surface-container-low rounded-2xl p-8 border border-surface-variant';
 const puce = 'flex items-start gap-3';
@@ -275,6 +312,93 @@ export default function AgenceLaTestePage() {
                     <p className="text-on-surface-variant text-body-md">{o.resume}</p>
                   </div>
                 </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Le chantier de référence du secteur */}
+        <section className="py-20 md:py-24 bg-surface-container-low" id="pyla">
+          <div className="max-w-container-max mx-auto px-6 md:px-16">
+            <div className="max-w-3xl">
+              <h2 className="font-display-md text-display-md-mobile md:text-display-md text-on-surface mb-6">
+                Notre chantier du Pyla-sur-Mer
+              </h2>
+              <p className="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                C&apos;est la réponse la plus honnête à la question « avez-vous déjà travaillé ici ». Au
+                Pyla-sur-Mer, sur la commune de La Teste-de-Buch, une maison a gagné un étage entier. Nous avons
+                monté les murs en ossature bois, posé le bardage, refait l&apos;étanchéité de la terrasse qui
+                entoure le nouvel étage, puis couvert cette terrasse de dalles sur plots.
+              </p>
+              <ul className="space-y-4 mb-8">
+                <li className={puce}>
+                  <span className={iconePuce} aria-hidden="true">water_drop</span>
+                  <span className="font-body-md text-body-md text-on-surface-variant">
+                    La terrasse qui court autour de l&apos;étage sert de toiture au niveau inférieur.
+                    L&apos;étanchéité passe donc avant tout le reste, relevée en pied de mur et sous les
+                    couvertines des acrotères.
+                  </span>
+                </li>
+                <li className={puce}>
+                  <span className={iconePuce} aria-hidden="true">layers</span>
+                  <span className="font-body-md text-body-md text-on-surface-variant">
+                    Les dalles grand format reposent sur des plots : l&apos;eau s&apos;écoule librement dessous
+                    jusqu&apos;aux évacuations, et une dalle se soulève sans toucher à la membrane.
+                  </span>
+                </li>
+                <li className={puce}>
+                  <span className={iconePuce} aria-hidden="true">check_circle</span>
+                  <span className="font-body-md text-body-md text-on-surface-variant">
+                    Ossature taillée et assemblée à blanc à notre atelier des Billaux, puis levée sur place :
+                    c&apos;est ce qui réduit le temps où la maison reste ouverte.
+                  </span>
+                </li>
+              </ul>
+              <p className="font-body-md text-body-md text-on-surface-variant">
+                Le chantier est raconté en détail, photos à l&apos;appui, dans{' '}
+                <a href="/realisations" className="text-secondary-dark font-semibold hover:underline">
+                  nos réalisations
+                </a>
+                . Le volet toiture est développé sur notre page{' '}
+                <a href="/toiture-etancheite" className="text-secondary-dark font-semibold hover:underline">
+                  toiture et étanchéité
+                </a>
+                , et l&apos;ouvrage lui-même sur celle des{' '}
+                <a
+                  href="/extension-ossature-bois-bassin-arcachon"
+                  className="text-secondary-dark font-semibold hover:underline"
+                >
+                  extensions et maisons bois sur le Bassin
+                </a>
+                .
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="py-20 md:py-24 bg-surface">
+          <div className="max-w-container-max mx-auto px-6 md:px-16">
+            <h2 className="font-display-md text-display-md-mobile md:text-display-md text-on-surface mb-12">
+              Questions fréquentes
+            </h2>
+            <div className="max-w-3xl space-y-4">
+              {FAQ.map((f) => (
+                <details
+                  key={f.q}
+                  className="group border border-outline-variant rounded-xl p-6 bg-surface-container"
+                >
+                  <summary className="flex items-center justify-between gap-4 cursor-pointer font-title-md text-title-md text-on-surface">
+                    {f.q}
+                    <span
+                      className="material-symbols-outlined text-secondary-dark shrink-0 group-open:rotate-180 transition-transform"
+                      aria-hidden="true"
+                    >
+                      expand_more
+                    </span>
+                  </summary>
+                  <p className="font-body-md text-body-md text-on-surface-variant mt-4">{f.r}</p>
+                </details>
               ))}
             </div>
           </div>

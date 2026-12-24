@@ -483,6 +483,13 @@ export const ZONES: Zone[] = [
     parent: { slug: 'bassin-arcachon', nom: "Bassin d'Arcachon" },
     offres: [
       {
+        slug: 'carport-bassin-arcachon',
+        titre: 'Carports sur le Bassin',
+        icone: 'garage_home',
+        resume:
+          "Une structure ouverte sur ses côtés : le vent passe dessous, et c'est l'ancrage qui décide, pas la section des poteaux.",
+      },
+      {
         slug: 'terrasse-bois-bassin-arcachon',
         titre: 'Terrasses bois sur le Bassin',
         icone: 'deck',
@@ -688,6 +695,13 @@ export const ZONES: Zone[] = [
     parent: { slug: 'bassin-arcachon', nom: "Bassin d'Arcachon" },
     offres: [
       {
+        slug: 'carport-bassin-arcachon',
+        titre: 'Carports sur le Bassin',
+        icone: 'garage_home',
+        resume:
+          "Une structure ouverte sur ses côtés : le vent passe dessous, et c'est l'ancrage qui décide, pas la section des poteaux.",
+      },
+      {
         slug: 'pergola-bassin-arcachon',
         titre: 'Pergolas sur le Bassin',
         icone: 'blinds',
@@ -889,6 +903,13 @@ export const ZONES: Zone[] = [
     ouvrage: 'Extensions et maisons bois',
     parent: { slug: 'bassin-arcachon', nom: "Bassin d'Arcachon" },
     offres: [
+      {
+        slug: 'carport-bassin-arcachon',
+        titre: 'Carports sur le Bassin',
+        icone: 'garage_home',
+        resume:
+          "Une structure ouverte sur ses côtés : le vent passe dessous, et c'est l'ancrage qui décide, pas la section des poteaux.",
+      },
       {
         slug: 'pergola-bassin-arcachon',
         titre: 'Pergolas sur le Bassin',
@@ -1130,6 +1151,149 @@ export const ZONES: Zone[] = [
   },
 
   // -----------------------------------------------------------------------
+  // Carports sur le Bassin : page ouverte le 24/12/2026 sur les données
+  // Search Console. « carport bois la teste de buch » est la deuxième requête
+  // du site (620 impressions), et la grappe carport + Bassin pèse environ
+  // 1 220 impressions, toutes à zéro clic, sans aucune page dédiée alors que
+  // les trois autres offres du secteur ont la leur.
+  //
+  // Aucun carport n'est posé sur le Bassin à ce jour : la page le dit, comme
+  // les pages sœurs le font pour leur propre ouvrage. Les références sont
+  // Libourne et Les Billaux, et les légendes l'assument.
+  // -----------------------------------------------------------------------
+  {
+    slug: 'carport-bassin-arcachon',
+    nom: "Bassin d'Arcachon",
+    article: 'sur le',
+    ouvrage: 'Carports',
+    parent: { slug: 'bassin-arcachon', nom: "Bassin d'Arcachon" },
+    offres: [
+      {
+        slug: 'pergola-bassin-arcachon',
+        titre: 'Pergolas sur le Bassin',
+        icone: 'blinds',
+        resume:
+          "Le vent, les embruns et l'avis de l'Architecte des Bâtiments de France : les trois points qu'un devis de pergola oublie ici.",
+      },
+      {
+        slug: 'terrasse-bois-bassin-arcachon',
+        titre: 'Terrasses bois sur le Bassin',
+        icone: 'deck',
+        resume:
+          "Le sable ne porte pas, la sous-face doit rester ventilée, et la nuance d'inox décide de l'aspect dans dix ans.",
+      },
+      {
+        slug: 'extension-ossature-bois-bassin-arcachon',
+        titre: 'Extensions et maisons bois sur le Bassin',
+        icone: 'home_work',
+        resume:
+          'Gagner une pièce, ouvrir sur le jardin ou construire la maison entière : conception, fabrication et pose par la même équipe.',
+      },
+    ],
+    projet: "Carport, Bassin d'Arcachon",
+    communes: [
+      'La Teste-de-Buch',
+      'Arcachon',
+      'Gujan-Mestras',
+      'Le Teich',
+      'Biganos',
+      'Audenge',
+      'Andernos-les-Bains',
+      'Lège-Cap-Ferret',
+    ],
+    title: "Carport bois ou aluminium à La Teste et sur le Bassin",
+    description:
+      "Carport bois ou aluminium sur le Bassin d'Arcachon : ce que le vent, le sable et les embruns changent à l'ancrage, et quand la déclaration est due.",
+    keywords:
+      "carport bois La Teste-de-Buch, carport bois Bassin d'Arcachon, carport Arcachon, carport aluminium La Teste, carport bois Gujan-Mestras, carport adossé Bassin, abri voiture Bassin d'Arcachon",
+    accent: 'sur mesure',
+    h1: "Carports bois et aluminium sur mesure sur le Bassin d'Arcachon",
+    chapo: `Nous travaillons déjà sur le Bassin, rendez-vous, relevés et chantiers, et nous y ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. Voici ce que le terrain change à un carport, et ce que nous en faisons.`,
+    cover: '/images/realisations/carport-bois-trapeze-libourne-1.webp',
+    coverW: 1448,
+    coverH: 1086,
+    coverAlt:
+      "Carport bois raboté adossé au pignon en pierre d'une maison, ferme apparente et couverture en tuiles, réalisation de L'Esprit Bois à Libourne",
+    contexte: {
+      titre: 'Ce qui change pour un carport entre Libourne et le Bassin',
+      paragraphes: [
+        "Un carport est une structure légère, couverte et ouverte sur ses côtés. C'est précisément ce qui le rend sensible ici : le vent ne le contourne pas, il passe dessous. Sur le Bassin, c'est l'ancrage qui décide de sa tenue, pas la section des poteaux, et le zonage réglementaire du vent se lit à la commune.",
+        "Le sol ajoute sa question. Le sable ne porte pas de la même façon qu'une terre du Libournais : la fondation se dimensionne au relevé, pas au catalogue. Sous pinède, les aiguilles de pin s'invitent dans les évacuations d'une couverture plate et finissent par la faire déborder.",
+        "Le sel, lui, ne s'attaque pas au bois mais à la visserie : en ambiance marine, l'inox A4 n'est pas une option. Sur un carport aluminium, le thermolaquage seul ne dit rien de l'alliage, c'est la qualification du laqueur qui compte, Qualicoat pour le laquage et Qualimarine pour les ambiances marines.",
+      ],
+    },
+    galerie: [
+      {
+        src: '/images/realisations/carport-aluminium-led-les-billaux-1.webp',
+        w: 1600,
+        h: 1200,
+        alt: "Carport aluminium anthracite de 3 mètres sur 5 sur quatre poteaux, éclairage LED intégré, réalisation de L'Esprit Bois aux Billaux",
+        legende:
+          "Les Billaux, carport aluminium : ce n'est pas le Bassin, mais c'est la même question de laquage qu'en bord de mer.",
+      },
+      {
+        src: '/images/realisations/carport-bois-trapeze-libourne-3.webp',
+        w: 1600,
+        h: 1200,
+        alt: "Détail de la charpente d'un carport bois adossé, sous-face en lambris et pieds de poteaux décollés du sol, réalisation de L'Esprit Bois à Libourne",
+        legende:
+          "Libourne, carport bois en trapèze : pieds de poteaux décollés du sol, le détail qui décide de la durée de vie, ici comme sur le sable.",
+      },
+    ],
+    chantiers: ['libourne-carport-trapeze', 'les-billaux-carport-aluminium'],
+    chantiersTitre: 'Nos carports, à l\'intérieur des terres',
+    chantiersIntro:
+      "Disons-le franchement : nous n'avons pas encore posé de carport sur le Bassin. Nos deux références sont à Libourne, un carport bois en trapèze taillé pour une limite de propriété, et aux Billaux, un carport aluminium de 3 sur 5 mètres. Ce ne sont pas des chantiers de bord de mer, mais ce sont les mêmes questions d'ancrage, de limite séparative et de pieds de poteaux. Ce que le Bassin ajoute, nous le traitons déjà sur nos ouvrages posés là-bas.",
+    guides: [
+      {
+        slug: 'carport-bois-guide',
+        titre: 'Carport bois : le choisir et l\'intégrer',
+        pourquoi:
+          "Essences, toitures possibles et intégration au bâti : la base avant de parler ancrage et sel.",
+      },
+      {
+        slug: 'carport-aluminium-ou-bois-comparatif',
+        titre: 'Carport aluminium ou bois : le comparatif',
+        pourquoi:
+          "Contient le passage sur Qualicoat et Qualimarine, à lire avant de signer un devis en bord de mer.",
+      },
+      {
+        slug: 'autorisation-urbanisme-abri-carport-pergola-2026',
+        titre: 'Carport, abri, pergola : quelle autorisation ?',
+        pourquoi:
+          "En site classé, l'exonération sous 5 m² ne s'applique pas : le Bassin en concentre plusieurs.",
+      },
+    ],
+    acces:
+      ACCES_PREFIXE +
+      "Le relevé et le devis sont gratuits, déplacement compris. La fabrication reste à notre atelier des Billaux, près de Libourne : la charpente y est taillée et assemblée à blanc, puis levée chez vous en quelques jours.",
+    accesTitre: 'Sur le Bassin, et bientôt à La Teste-de-Buch',
+    accesLien: ACCES_LIEN,
+    faq: [
+      {
+        q: 'Avez-vous déjà posé un carport sur le Bassin ?',
+        r: "Non, pas à ce jour, et nous préférons le dire. Nous travaillons sur le Bassin, avec des chantiers livrés dont une surélévation en ossature bois au Pyla-sur-Mer, mais nos carports sont pour l'instant à Libourne et aux Billaux. Les contraintes du secteur, vent, sable, sel et sites classés, nous les traitons déjà sur les ouvrages que nous y posons.",
+      },
+      {
+        q: 'Un carport tient-il au vent du Bassin ?',
+        r: "Oui, à condition d'être dimensionné pour, et c'est l'ancrage qui décide. Un carport est ouvert sur ses côtés : le vent passe dessous et cherche à soulever la couverture. Le zonage réglementaire du vent se lit à la commune, et l'exposition réelle d'une parcelle abritée par la forêt n'a rien à voir avec celle d'une façade ouverte sur l'eau. Nous relevons avant de dimensionner.",
+      },
+      {
+        q: 'Faut-il une autorisation pour un carport à La Teste ou à Arcachon ?',
+        r: "Presque toujours, et plus tôt qu'ailleurs. Le Bassin concentre les sites classés, la Ville d'Hiver d'Arcachon depuis 1985, la dune du Pilat, la forêt communale de La Teste-de-Buch. Dans ces périmètres, l'exonération sous 5 m² ne s'applique pas : la déclaration préalable est due dès le premier mètre carré. Nous montons le dossier avec vous.",
+      },
+      {
+        q: 'Bois ou aluminium pour un carport en bord de mer ?',
+        r: "Les deux tiennent, si on les prépare. En bois, nous taillons en douglas, en mélèze ou en red cedar et nous décollons systématiquement les pieds de poteaux du sol : c'est ce détail qui décide de la durée de vie, car le sel s'attaque à la visserie plus qu'au bois, d'où l'inox A4. En aluminium, demandez la qualification Qualimarine du laqueur, pas seulement Qualicoat.",
+      },
+      {
+        q: 'Le sable supporte-t-il les fondations d\'un carport ?',
+        r: "Oui, mais pas n'importe comment. La portance d'un sol sableux se vérifie au relevé : c'est elle qui décide du type et de la profondeur de fondation, et non une règle valable partout. C'est la même question que pour une terrasse sur le Bassin, et nous la posons avant de chiffrer.",
+      },
+    ],
+  },
+
+  // -----------------------------------------------------------------------
   // Page mère du Bassin d'Arcachon.
   //
   // Seul secteur du site à porter plusieurs pages d'offre, donc le seul à
@@ -1142,6 +1306,13 @@ export const ZONES: Zone[] = [
     nom: "Bassin d'Arcachon",
     article: 'sur le',
     offres: [
+      {
+        slug: 'carport-bassin-arcachon',
+        titre: 'Carports sur le Bassin',
+        icone: 'garage_home',
+        resume:
+          "Une structure ouverte sur ses côtés : le vent passe dessous, et c'est l'ancrage qui décide, pas la section des poteaux.",
+      },
       {
         slug: 'pergola-bassin-arcachon',
         titre: 'Pergolas sur le Bassin',

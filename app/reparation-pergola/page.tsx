@@ -135,8 +135,11 @@ const jsonld = [
     serviceType: 'Réparation de pergola aluminium',
     url: `${SITE.url}/reparation-pergola`,
     provider: ENTREPRISE_REF,
+    /* Bordeaux déclaré au même titre que Libourne : le titre de la page le
+       promet depuis le 24/12, la zone desservie doit le dire aussi. */
     areaServed: [
       { '@type': 'City', name: 'Libourne' },
+      { '@type': 'City', name: 'Bordeaux' },
       { '@type': 'AdministrativeArea', name: 'Gironde' },
     ],
     description:

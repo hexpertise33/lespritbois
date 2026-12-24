@@ -2374,6 +2374,22 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
 | 2026-12-17 | publié  | Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment | terrasse-bois-glissante-hiver |
 | 2026-12-19 | publié  | Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches | fenetre-baie-extension-ossature-bois-pose |
+| 2026-12-24 | proposé | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
+
+**Run du 23/12/2026 : préparé, en attente de la validation de David. Repris et redaté au
+24/12 par le run du 24/12, sans rédiger d'autre article.** Test de cadence :
+dernière entrée 19/12, rien depuis. Les 17/12 et 19/12 étant bois, sujet **aluminium** ;
+réserve vide, trou identifié par recoupement (toiture de véranda seule, alors que le
+remplacement complet, la condensation et les couvertures de pergola sont déjà traités).
+Aucun prix, aucune épaisseur, aucune charge, aucune pente, aucun DTU. Maillage 4 bis :
+liens depuis `condensation-veranda-aluminium-hiver` (vieille toiture en polycarbonate) et
+`remplacer-veranda-ancienne-aluminium-renovation` (signes de fin de vie). Images : cover
+Unsplash (Annie Spratt, véranda à profilés d'aspect bois, sans doute PVC), plaques
+alvéolaires neuves Pixabay (falconsoft), intérieur Pexels 31267704 (Alexander F Ungerer),
+deux photos chantier maison Saint-Pey-de-Castets (pergola, légendées comme telle, déjà
+servies dans l'article sur le remplacement). **Aucune photo maison de véranda ni de
+polycarbonate jauni** : à photographier. La session a démarré dans l'ancienne copie
+iCloud du dépôt, d'où un build lancé avec `--prefix`. Prochain article : **bois**.
 
 **Run du 15/12/2026, publié le 17/12 après validation de David (redaté au 17/12).**
 Commit `7c1d04e`, poussé et déployé par une **autre session** à partir des fichiers

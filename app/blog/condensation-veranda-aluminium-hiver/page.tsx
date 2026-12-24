@@ -550,9 +550,12 @@ export default function ArticleCondensationVerandaAluminiumHiverPage() {
               </h3>
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 Les plaques alvéolaires anciennes isolent peu, et avec les années l&apos;humidité s&apos;installe parfois
-                dans les alvéoles, où elle devient impossible à sécher et où se développent des traces sombres. Remplacer
-                la couverture par des panneaux isolants ou un vitrage adapté est souvent possible, si la structure peut
-                les recevoir. Les matériaux de couverture et leurs limites sont comparés dans notre article sur{' '}
+                dans les alvéoles, où elle devient impossible à sécher et où se développent des traces sombres.{' '}
+                <a href="/blog/changer-toiture-veranda-polycarbonate-panneaux" className={lienInterne}>
+                  Changer la toiture de la véranda
+                </a>{' '}
+                pour des panneaux isolants ou un vitrage adapté est souvent possible, si la structure peut les recevoir.
+                Les matériaux de couverture et leurs limites sont comparés dans notre article sur{' '}
                 <a href="/blog/couverture-pergola-carport-toiture-materiaux" className={lienInterne}>
                   les couvertures de pergola et de carport, du polycarbonate au panneau isolant
                 </a>

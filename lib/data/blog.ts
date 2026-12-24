@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'changer-toiture-veranda-polycarbonate-panneaux',
+    titre: "Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant",
+    extrait:
+      "On peut changer la toiture d'une véranda sans remplacer la véranda si trois points passent l'examen : la structure, les profilés de toiture, et le raccord à la façade avec l'évacuation d'eau. Panneau isolant, vitrage ou toiture mixte, déroulé du chantier, urbanisme et ce qu'un toit neuf ne corrigera pas : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-24',
+    categorie: 'Guide · Vérandas aluminium',
+    image: '/images/blog/changer-toiture-veranda-polycarbonate-panneaux/veranda-adossee-maison-vue-jardin.webp',
+    imageLargeur: 1200,
+    imageHauteur: 658,
+  },
+  {
     slug: 'fenetre-baie-extension-ossature-bois-pose',
     titre: "Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches",
     extrait:

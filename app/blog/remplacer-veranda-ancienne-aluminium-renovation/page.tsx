@@ -349,7 +349,11 @@ export default function ArticleRemplacerVerandaPage() {
                 <a href="/blog/condensation-veranda-aluminium-hiver" className={lienInterne}>
                   lire où apparaît la condensation dans une véranda
                 </a>{' '}
-                évite de remplacer pour rien. Trois ou quatre à la fois, sur une structure dont on ne trouve
+                évite de remplacer pour rien. Et quand seule la couverture est fatiguée, on peut parfois{' '}
+                <a href="/blog/changer-toiture-veranda-polycarbonate-panneaux" className={lienInterne}>
+                  changer la toiture sans changer la véranda
+                </a>
+                . Trois ou quatre à la fois, sur une structure dont on ne trouve
                 plus les pièces, c&apos;est une véranda qui coûte chaque année un peu plus pour un confort qui baisse.
                 C&apos;est à ce moment-là que la question du remplacement devient rationnelle, et pas seulement
                 esthétique.

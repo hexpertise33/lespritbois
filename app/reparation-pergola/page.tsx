@@ -98,7 +98,7 @@ const A_ENVOYER = [
 const FAQ = [
   {
     q: 'Réparez-vous une pergola posée par une autre entreprise ?',
-    r: "Oui, à condition d'identifier la gamme et de pouvoir approvisionner la pièce. Nous intervenons régulièrement à Libourne et en Gironde sur des pergolas que nous n'avons pas posées : le premier travail consiste à retrouver le fabricant et les références. Beaucoup des dépannages difficiles que nous voyons concernent des ouvrages vendus à distance et posés par une équipe de passage.",
+    r: "Oui, à condition d'identifier la gamme et de pouvoir approvisionner la pièce. Nous intervenons régulièrement à Libourne, dans la métropole bordelaise et dans le reste de la Gironde sur des pergolas que nous n'avons pas posées : le premier travail consiste à retrouver le fabricant et les références. Beaucoup des dépannages difficiles que nous voyons concernent des ouvrages vendus à distance et posés par une équipe de passage.",
   },
   {
     q: 'Et si la pièce n’existe plus ?',
@@ -114,7 +114,7 @@ const FAQ = [
   },
   {
     q: 'Réparez-vous aussi les carports en aluminium ?',
-    r: "Oui. Nous intervenons sur des pergolas et des carports en aluminium que nous n'avons pas posés, à Libourne et dans le reste de la Gironde, aux mêmes conditions : identifier la gamme, puis approvisionner la pièce.",
+    r: "Oui. Nous intervenons sur des pergolas et des carports en aluminium que nous n'avons pas posés, à Libourne, à Bordeaux et dans le reste de la Gironde, aux mêmes conditions : identifier la gamme, puis approvisionner la pièce.",
   },
 ];
 
@@ -202,8 +202,8 @@ export default function ReparationPergolaPage() {
             </h1>
             <p className="font-body-lg text-body-lg text-white/85 max-w-2xl mb-8">
               Moteur qui ne répond plus, lames bloquées, store zip déchiré, pergola qui fuit : nous réparons
-              les pergolas que nous avons posées comme celles posées par d&apos;autres, à Libourne et dans toute
-              la Gironde.
+              les pergolas que nous avons posées comme celles posées par d&apos;autres, à Libourne, à Bordeaux
+              et dans toute la Gironde.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
@@ -390,7 +390,8 @@ export default function ReparationPergolaPage() {
               <h2 className="font-headline-md text-headline-md mb-4 text-center">Décrivez-nous la panne</h2>
               <p className="font-body-md text-body-md text-on-primary/80 mb-8 text-center">
                 Dites-nous ce qui ne fonctionne plus et, si vous les connaissez, la marque et la gamme de la
-                pergola. Nous intervenons à Libourne et dans toute la Gironde. Vous pouvez aussi appeler le{' '}
+                pergola. Nous intervenons à Libourne, dans la métropole bordelaise et dans toute la Gironde.
+                Vous pouvez aussi appeler le{' '}
                 <a href={CONTACT.telHref} className="underline underline-offset-4">
                   {CONTACT.telAffiche}
                 </a>

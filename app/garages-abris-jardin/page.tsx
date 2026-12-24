@@ -39,6 +39,7 @@ const FAQ = [
   {
     q: 'Quel toit choisir pour un garage ou un abri ?',
     r: "Le toit plat étanché donne une ligne basse et contemporaine. Le bac acier est léger et rapide à poser. La tuile, sur liteaux ou sur plaque sous tuile, fait famille avec une maison girondine. Le règlement d'urbanisme impose parfois l'une ou l'autre : nous le vérifions avant de proposer.",
+    lien: { href: '/toiture-etancheite', texte: 'Toiture et étanchéité : ce que nous posons' },
   },
   {
     q: 'Pourquoi le sur mesure plutôt qu’un kit ?',

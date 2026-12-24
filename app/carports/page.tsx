@@ -1409,7 +1409,9 @@ export default function CarportsPage() {
                 <a href="/bassin-arcachon" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">Bassin d'Arcachon</a>,
                 nous assurons déjà rendez-vous et chantiers, et ouvrons notre{' '}
                 <a href="/agence-la-teste-de-buch" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">agence de La Teste-de-Buch</a>{' '}
-                en {AGENCE_LA_TESTE.ouverture}.
+                en {AGENCE_LA_TESTE.ouverture}. Le vent, le sable et les sites classés y changent l&apos;ancrage
+                d&apos;un carport : c&apos;est le sujet de notre page{' '}
+                <a href="/carport-bassin-arcachon" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">carport sur le Bassin d&apos;Arcachon</a>.
               </p>
             </div>
             <div>

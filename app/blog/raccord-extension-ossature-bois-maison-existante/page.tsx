@@ -593,6 +593,7 @@ export default function ArticleRaccordExtensionOssatureBoisPage() {
                 Libournais, et vous comprenez pourquoi nous regardons la maison entière avant de dessiner son
                 agrandissement. À Libourne et aux alentours, cette lecture du bâti et du terrain fait partie de nos{' '}
                 <a href="/constructions-bois" className={lienInterne}>constructions bois</a>, de l&apos;étude à la pose.
+                Le raccord de deux toitures relève de notre travail de <a href="/toiture-etancheite" className={lienInterne}>toiture et étanchéité</a>.
                 Vous pouvez voir des projets concrets dans{' '}
                 <a href="/realisations" className={lienInterne}>nos réalisations</a>.
               </p>

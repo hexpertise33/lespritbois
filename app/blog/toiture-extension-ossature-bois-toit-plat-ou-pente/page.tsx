@@ -656,7 +656,8 @@ export default function ArticleToitureExtensionOssatureBoisPage() {
                 <a href="/constructeur-ossature-bois-gironde" className={lienInterne}>
                   constructeur ossature bois en Gironde
                 </a>
-                , de Libourne au reste du département. Vous pouvez voir les toitures que nous avons posées dans{' '}
+                , de Libourne au reste du département. Le détail de ce que nous posons et étanchéifions est sur
+                notre page <a href="/toiture-etancheite" className={lienInterne}>toiture et étanchéité</a>. Vous pouvez voir les toitures que nous avons posées dans{' '}
                 <a href="/realisations" className={lienInterne}>nos réalisations</a>, découvrir l&apos;ensemble de nos{' '}
                 <a href="/constructions-bois" className={lienInterne}>constructions bois</a>, ou nous décrire votre
                 maison via la{' '}

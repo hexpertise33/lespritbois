@@ -913,7 +913,14 @@ export default function ConstructionsBoisPage() {
               galerie.
             </p>
             <p className="mt-10 text-on-surface-variant text-body-md">
-              Découvrez aussi{' '}
+              Nos constructions sont livrées hors d&apos;eau hors d&apos;air : la{' '}
+              <a
+                href="/toiture-etancheite"
+                className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors"
+              >
+                toiture et son étanchéité
+              </a>{' '}
+              font partie du lot. Découvrez aussi{' '}
               <a
                 href="/realisations"
                 className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors"

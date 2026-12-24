@@ -1,5 +1,9 @@
 # Plan d'action — audit du 24/12/2026
 
+> **Mise à jour du 24/12 au soir.** Les points 0, 0 bis et 3 sont faits et
+> déployés, ainsi qu'un chantier non prévu : l'ouverture d'une page
+> toiture et étanchéité. Détail en fin de document.
+
 Chaque action porte son indicateur de démenti : comment savoir qu'elle a échoué,
 sans relancer un audit complet.
 
@@ -76,3 +80,34 @@ reste une estimation. Une clé PageSpeed/CrUX suffit.
 - **Ne pas retoucher les balises de `/carports`.** Elles ont fait leur travail :
   dix-sept fois plus d'impressions et onze places gagnées. Le frein restant est
   l'autorité, pas le on-page.
+
+
+---
+
+## Fait dans la nuit du 24/12
+
+| Action | État | Mesure |
+|---|---|---|
+| Page `/toiture-etancheite` ouverte | ✅ déployée | métier non couvert, grappe ~500 impressions |
+| Page `/carport-bassin-arcachon` ouverte | ✅ déployée | 2 209 mots, grappe ~1 220 impressions |
+| `/agence-la-teste-de-buch` étoffée | ✅ déployée | 731 → 1 219 mots, FAQ + FAQPage ajoutées |
+| `/reparation-pergola` élargie à Bordeaux | ✅ déployée | titre, description, schema **et corps** |
+| Date d'ouverture centralisée | ✅ déployée | 15 occurrences → 1 constante |
+| Maillage des pages neuves | ✅ déployée | 0 page orpheline sur 96 |
+| Indexation demandée | ✅ confirmée | toiture, carport Bassin, agence |
+
+**Contrôle final des 96 pages : zéro anomalie.** Tous les titles dans 30–65,
+toutes les descriptions dans 110–160, un seul `h1` par page, canoniques
+auto-référentes, 948 images et aucune sans attribut `alt`.
+
+### Reste à faire, et pourquoi ce n'est pas fait
+
+- **Articles « problème » à écrire** : évacuation d'eau et neige sur pergola
+  (215 impressions), étude de sol argileux (161), toit plat ossature bois (131),
+  raccord de toiture (117), fondation sans béton (115). C'est le travail du
+  pipeline éditorial, à sa cadence, pas un correctif ponctuel.
+- **Clé API Google** : sans elle, aucune donnée Core Web Vitals de terrain.
+  Demande une action de David.
+- **`/garages-abris-jardin` (945 mots) et `/qui-sommes-nous` (1 034)** : les deux
+  pages hors blog les plus courtes désormais. Ni l'une ni l'autre ne peut être
+  étoffée sans matière nouvelle de l'entreprise.

@@ -531,7 +531,7 @@ export const ZONES: Zone[] = [
     accent: 'sur mesure',
     h1: "Pergolas bioclimatiques et bois sur mesure sur le Bassin d'Arcachon",
     chapo:
-      "Nous travaillons déjà sur le Bassin, rendez-vous, relevés et chantiers, et nous y ouvrons une agence à La Teste-de-Buch en janvier 2027. Voici ce que le terrain change à une pergola, et ce que nous en faisons.",
+      `Nous travaillons déjà sur le Bassin, rendez-vous, relevés et chantiers, et nous y ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. Voici ce que le terrain change à une pergola, et ce que nous en faisons.`,
     cover: '/images/realisations/pergola-aluminium-store-zip-libourne-2.webp',
     coverW: 1200,
     coverH: 900,
@@ -647,7 +647,7 @@ export const ZONES: Zone[] = [
     faq: [
       {
         q: 'Intervenez-vous sur tout le Bassin ?',
-        r: "Oui. Nous y faisons déjà rendez-vous, relevés et chantiers, à La Teste-de-Buch, Arcachon, Gujan-Mestras, Le Teich, Biganos, Audenge, Andernos-les-Bains et jusqu'au Cap-Ferret, et nous ouvrons une agence à La Teste-de-Buch en janvier 2027. Le relevé et le devis sont gratuits, déplacement compris : vous n'avez pas besoin d'attendre l'ouverture pour nous appeler.",
+        r: `Oui. Nous y faisons déjà rendez-vous, relevés et chantiers, à La Teste-de-Buch, Arcachon, Gujan-Mestras, Le Teich, Biganos, Audenge, Andernos-les-Bains et jusqu'au Cap-Ferret, et nous ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. Le relevé et le devis sont gratuits, déplacement compris : vous n'avez pas besoin d'attendre l'ouverture pour nous appeler.`,
       },
       {
         q: 'Une pergola tient-elle au vent du Bassin ?',
@@ -738,7 +738,7 @@ export const ZONES: Zone[] = [
     accent: 'sur mesure',
     h1: "Terrasses bois sur mesure sur le Bassin d'Arcachon",
     chapo:
-      "Sur le Bassin, une terrasse se joue sous le platelage : le sable porte inégalement, et c'est cette question de portance qui commande tout le reste. Nous y travaillons déjà, et nous y ouvrons une agence à La Teste-de-Buch en janvier 2027.",
+      `Sur le Bassin, une terrasse se joue sous le platelage : le sable porte inégalement, et c'est cette question de portance qui commande tout le reste. Nous y travaillons déjà, et nous y ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}.`,
     /* Couverture en paysage : le bandeau du héros est deux fois plus large que
        haut, une photo en portrait y perdrait la moitié de sa hauteur (voir
        `verifieCouvertures` en bas de ce fichier). Celle-ci montre la vis de
@@ -867,7 +867,7 @@ export const ZONES: Zone[] = [
       },
       {
         q: 'Posez-vous des terrasses sur tout le Bassin ?',
-        r: "Oui. Nous y faisons déjà rendez-vous, relevés et chantiers, à La Teste-de-Buch, Arcachon, Gujan-Mestras, Le Teich, Biganos, Audenge, Andernos-les-Bains et jusqu'au Cap-Ferret, et nous ouvrons une agence à La Teste-de-Buch en janvier 2027. Le relevé et le devis sont gratuits, déplacement compris. Sur le sable, c'est ce relevé qui décide de la fondation : nous le faisons avant de chiffrer, jamais après.",
+        r: `Oui. Nous y faisons déjà rendez-vous, relevés et chantiers, à La Teste-de-Buch, Arcachon, Gujan-Mestras, Le Teich, Biganos, Audenge, Andernos-les-Bains et jusqu'au Cap-Ferret, et nous ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. Le relevé et le devis sont gratuits, déplacement compris. Sur le sable, c'est ce relevé qui décide de la fondation : nous le faisons avant de chiffrer, jamais après.`,
       },
     ],
   },
@@ -1194,7 +1194,7 @@ export const ZONES: Zone[] = [
     accent: 'sur mesure',
     h1: "Aménagements extérieurs bois sur mesure sur le Bassin d'Arcachon",
     chapo:
-      "Nous travaillons déjà sur le Bassin, rendez-vous, relevés et chantiers, et nous y ouvrons une agence à La Teste-de-Buch en janvier 2027. Voici ce que le terrain impose, ouvrage par ouvrage.",
+      `Nous travaillons déjà sur le Bassin, rendez-vous, relevés et chantiers, et nous y ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. Voici ce que le terrain impose, ouvrage par ouvrage.`,
     /* Seule couverture du site qui montre un lieu et non un ouvrage. C'est
        assumé : cette page est une page mère, elle annonce un secteur. L'alt le
        dit explicitement pour qu'on ne puisse pas la lire comme une réalisation. Photo fournie par David, libre de droits (confirmé le 25/08/2026). */
@@ -1294,7 +1294,7 @@ export const ZONES: Zone[] = [
     faq: [
       {
         q: 'Intervenez-vous sur le Bassin d’Arcachon ?',
-        r: "Oui, nous y travaillons déjà : rendez-vous, relevés et chantiers, sur toutes les communes du Bassin. Nous y ouvrons une agence au 29 allée des Mousserons, à La Teste-de-Buch, en janvier 2027. Le relevé et le devis sont gratuits, déplacement compris.",
+        r: `Oui, nous y travaillons déjà : rendez-vous, relevés et chantiers, sur toutes les communes du Bassin. Nous y ouvrons une agence au 29 allée des Mousserons, à La Teste-de-Buch, en ${AGENCE_LA_TESTE.ouverture}. Le relevé et le devis sont gratuits, déplacement compris.`,
       },
       {
         q: 'Quels ouvrages réalisez-vous sur le secteur ?',
@@ -1302,7 +1302,7 @@ export const ZONES: Zone[] = [
       },
       {
         q: 'Le déplacement est-il facturé ?',
-        r: "Non. Le relevé et le devis sont gratuits, déplacement compris, aujourd'hui comme après l'ouverture de l'agence de La Teste-de-Buch en janvier 2027. La fabrication se fait à notre atelier des Billaux : nous y préparons un maximum pour réduire le nombre de journées sur place.",
+        r: `Non. Le relevé et le devis sont gratuits, déplacement compris, aujourd'hui comme après l'ouverture de l'agence de La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. La fabrication se fait à notre atelier des Billaux : nous y préparons un maximum pour réduire le nombre de journées sur place.`,
       },
       {
         q: 'Faut-il une autorisation pour un ouvrage extérieur sur le Bassin ?',

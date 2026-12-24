@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { buildMetadata } from '@/lib/metadata';
-import { AUTEUR_REF } from '@/lib/data/navigation';
+import { AGENCE_LA_TESTE, AUTEUR_REF } from '@/lib/data/navigation';
 import JsonLd from '@/components/JsonLd';
 import SiteNav from '@/components/SiteNav';
 import SiteFooter from '@/components/SiteFooter';
@@ -445,7 +445,7 @@ export default function ArticlePergolaAluminiumBordDeMerPage() {
                 <a href="/agence-la-teste-de-buch" className={lienInterne}>
                   agence à La Teste-de-Buch
                 </a>{' '}
-                en janvier 2027.
+                en {AGENCE_LA_TESTE.ouverture}.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant">
                 Notre zone d&apos;intervention couvre bien le secteur : nous détaillons nos prestations sur la page{' '}

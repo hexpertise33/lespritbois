@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ENTREPRISE_REF } from '@/lib/data/navigation';
+import { AGENCE_LA_TESTE, ENTREPRISE_REF } from '@/lib/data/navigation';
 import { buildMetadata } from '@/lib/metadata';
 import JsonLd from '@/components/JsonLd';
 import SiteNav from '@/components/SiteNav';
@@ -1577,7 +1577,7 @@ export default function PergolasPage() {
                 <a href="/pergola-bassin-arcachon" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">pergola bioclimatique ou bois sur le Bassin d'Arcachon</a>,
                 de La Teste-de-Buch à Andernos-les-Bains, le vent et les embruns changent la conception : nous y
                 consacrons une page, et nous ouvrons notre{' '}
-                <a href="/agence-la-teste-de-buch" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">agence de La Teste-de-Buch</a> en janvier 2027.
+                <a href="/agence-la-teste-de-buch" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">agence de La Teste-de-Buch</a> en {AGENCE_LA_TESTE.ouverture}.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant mt-6">
                 Votre pergola est déjà posée et ne fonctionne plus ? Nous assurons aussi la{' '}

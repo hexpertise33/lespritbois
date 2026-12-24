@@ -17,7 +17,7 @@ const bassin = getZone('bassin-arcachon')!;
 export const metadata: Metadata = buildMetadata({
   title: 'Agence La Teste-de-Buch : pergola, terrasse, bois',
   description:
-    "L'Esprit Bois intervient déjà sur le Bassin d'Arcachon et ouvre une agence à La Teste-de-Buch en janvier 2027. Rendez-vous, relevé et devis gratuits.",
+    `L'Esprit Bois intervient déjà sur le Bassin d'Arcachon et ouvre une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}. Rendez-vous, relevé et devis gratuits.`,
   keywords:
     "agence L'Esprit Bois La Teste-de-Buch, charpentier La Teste-de-Buch, pergola La Teste-de-Buch, terrasse bois La Teste-de-Buch, artisan bois Bassin d'Arcachon",
   path: AGENCE_LA_TESTE.slug,

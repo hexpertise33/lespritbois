@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ENTREPRISE_REF } from '@/lib/data/navigation';
+import { AGENCE_LA_TESTE, ENTREPRISE_REF } from '@/lib/data/navigation';
 import { buildMetadata } from '@/lib/metadata';
 import JsonLd from '@/components/JsonLd';
 import SiteNav from '@/components/SiteNav';
@@ -229,7 +229,7 @@ const jsonld = [
         name: 'Intervenez-vous en dehors de Libourne ?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "Oui. Basés aux Billaux, nous intervenons dans tout le Libournais (Saint-Émilion, Coutras, Fronsac, Vayres, Izon, Saint-Denis-de-Pile, Castillon-la-Bataille, Guîtres, Branne), en Entre-deux-Mers et plus largement en Gironde, jusqu'à la métropole bordelaise. Sur le Bassin d'Arcachon, nous assurons déjà rendez-vous et chantiers, et ouvrons une agence à La Teste-de-Buch en janvier 2027.",
+          text: `Oui. Basés aux Billaux, nous intervenons dans tout le Libournais (Saint-Émilion, Coutras, Fronsac, Vayres, Izon, Saint-Denis-de-Pile, Castillon-la-Bataille, Guîtres, Branne), en Entre-deux-Mers et plus largement en Gironde, jusqu'à la métropole bordelaise. Sur le Bassin d'Arcachon, nous assurons déjà rendez-vous et chantiers, et ouvrons une agence à La Teste-de-Buch en ${AGENCE_LA_TESTE.ouverture}.`,
         },
       },
     ],
@@ -1409,7 +1409,7 @@ export default function CarportsPage() {
                 <a href="/bassin-arcachon" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">Bassin d'Arcachon</a>,
                 nous assurons déjà rendez-vous et chantiers, et ouvrons notre{' '}
                 <a href="/agence-la-teste-de-buch" className="text-secondary-dark underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary transition-colors">agence de La Teste-de-Buch</a>{' '}
-                en janvier 2027.
+                en {AGENCE_LA_TESTE.ouverture}.
               </p>
             </div>
             <div>
@@ -1676,7 +1676,7 @@ export default function CarportsPage() {
                   Oui. Basés aux Billaux, nous couvrons tout le Libournais (Saint-Émilion, Coutras, Fronsac, Vayres,
                   Izon, Saint-Denis-de-Pile, Castillon-la-Bataille, Guîtres, Branne), l'Entre-deux-Mers et plus
                   largement la Gironde, jusqu'à la métropole bordelaise. Sur le Bassin d'Arcachon, nous assurons
-                  déjà rendez-vous et chantiers, et ouvrons une agence à La Teste-de-Buch en janvier 2027.
+                  déjà rendez-vous et chantiers, et ouvrons une agence à La Teste-de-Buch en {AGENCE_LA_TESTE.ouverture}.
                 </p>
               </details>
             </div>

@@ -2374,10 +2374,14 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-13 | publié  | Pergola bioclimatique qui fuit : d'où vient l'eau, et ce qui se règle sans tout changer | pergola-bioclimatique-fuite-eau-lames |
 | 2026-12-17 | publié  | Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment | terrasse-bois-glissante-hiver |
 | 2026-12-19 | publié  | Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches | fenetre-baie-extension-ossature-bois-pose |
-| 2026-12-24 | proposé | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
+| 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
 
-**Run du 23/12/2026 : préparé, en attente de la validation de David. Repris et redaté au
-24/12 par le run du 24/12, sans rédiger d'autre article.** Test de cadence :
+**Run du 23/12/2026, publié le 24/12 (redaté au 24/12 par le run du 24/12, sans rédiger
+d'autre article).** Commit `99c4274`, poussé et déployé par une **autre session** : au
+« oui » de David dans la session de préparation, le travail était déjà fait. Vérifié
+ensuite : **200** sur l'article et les deux articles maillés, `datePublished` servi =
+`2026-12-24`. **Search Console : « La page est indexée » vue à l'écran**, aucune nouvelle
+demande envoyée. IndexNow : résultat non connu de cette session. Test de cadence :
 dernière entrée 19/12, rien depuis. Les 17/12 et 19/12 étant bois, sujet **aluminium** ;
 réserve vide, trou identifié par recoupement (toiture de véranda seule, alors que le
 remplacement complet, la condensation et les couvertures de pergola sont déjà traités).

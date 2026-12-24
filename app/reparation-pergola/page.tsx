@@ -29,11 +29,16 @@ const PROJET = 'Réparation de pergola';
 const PAGE_LABEL = '/reparation-pergola';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Réparation de pergola bioclimatique en Gironde',
+  /* Géographie élargie le 24/12/2026 sur les données Search Console (90 j) :
+     Bordeaux pèse 219 impressions sur cette intention (« reparation pergola
+     bioclimatique bordeaux » 101, « dépannage pergola bordeaux » 63,
+     « reparation pergola bordeaux » 55) et ne figurait ni au titre ni à la
+     description, alors que la métropole est desservie. */
+  title: 'Réparation de pergola bioclimatique : Gironde et Bordeaux',
   description:
-    "Moteur, lames bloquées, store zip, fuites : nous réparons les pergolas aluminium, même posées par une autre entreprise, à Libourne et en Gironde.",
+    "Moteur, lames bloquées, store zip, fuites : nous réparons et dépannons les pergolas aluminium, même posées par une autre entreprise, en Gironde et à Bordeaux.",
   keywords:
-    'réparation pergola bioclimatique Gironde, réparation pergola Gironde, dépannage pergola bioclimatique, SAV pergola aluminium, moteur pergola en panne, réparation store zip, réparation pergola Libourne',
+    'réparation pergola bioclimatique Gironde, réparation pergola Bordeaux, dépannage pergola bordeaux, réparation pergola Gironde, dépannage pergola bioclimatique, SAV pergola aluminium, moteur pergola en panne, réparation store zip, réparation pergola Libourne',
   path: '/reparation-pergola',
   ogImage: COVER,
   ogTitle: 'Réparation et dépannage de pergola bioclimatique en Gironde',

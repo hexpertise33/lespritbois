@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'extension-bois-zone-inondable-libourne',
+    titre: 'Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois',
+    extrait:
+      "Agrandir en zone inondable à Libourne est souvent possible, mais la couleur de la zone et la cote de référence décident avant le dessin : en zone bleue, aucun plancher de logement sous la cote ; en zone rouge, une seule extension limitée. Règlement du PPRI, niveau du plancher, ossature bois posée hors d'eau et dossier à déposer : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-28',
+    categorie: 'Guide · Ossature bois',
+    image: '/images/blog/extension-bois-zone-inondable-libourne/crue-plaine-couverture.webp',
+    imageLargeur: 1200,
+    imageHauteur: 900,
+  },
+  {
     slug: 'changer-toiture-veranda-polycarbonate-panneaux',
     titre: "Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant",
     extrait:

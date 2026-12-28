@@ -362,7 +362,11 @@ export default function ArticleSurelevationOssatureBoisPage() {
                 Il faut y ajouter ce qui ne se voit pas depuis la rue : un assainissement individuel avec son épandage,
                 une fosse et ses regards, un puits, un réseau enterré, autant de zones où l&apos;on ne pose pas de
                 fondations. Sur une parcelle de bourg girondin, entre les reculs, l&apos;épandage et l&apos;accès, il
-                arrive qu&apos;il ne reste littéralement aucune bande constructible.{' '}
+                arrive qu&apos;il ne reste littéralement aucune bande constructible. Près des rivières, le plan de
+                prévention du risque inondation peut aussi{' '}
+                <a href="/blog/extension-bois-zone-inondable-libourne" className={lienInterne}>
+                  limiter la surface d&apos;une extension en zone inondable
+                </a>.{' '}
                 <strong className="text-primary font-semibold">
                   C&apos;est ce constat, et lui seul, qui fait basculer un projet vers le haut.
                 </strong>

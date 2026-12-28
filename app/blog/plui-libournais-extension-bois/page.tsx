@@ -293,7 +293,11 @@ export default function ArticlePluiLibournaisExtensionBoisPage() {
                 est en ligne, ainsi que les{' '}
                 <a href={URL_ZONAGE} className={lienInterne} target="_blank" rel="noopener noreferrer">
                   plans de zonage par commune
-                </a>. Les règles de cet article viennent du premier, les zones se cherchent dans les seconds.
+                </a>. Les règles de cet article viennent du premier, les zones se cherchent dans les seconds. Près de
+                l&apos;Isle ou de la Dordogne, une servitude s&apos;y ajoute : lisez aussi{' '}
+                <a href="/blog/extension-bois-zone-inondable-libourne" className={lienInterne}>
+                  ce que le PPRI permet pour une extension en zone inondable
+                </a>.
               </p>
             </section>
 

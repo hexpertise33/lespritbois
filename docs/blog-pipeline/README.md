@@ -2375,6 +2375,18 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-17 | publié  | Terrasse en bois glissante en hiver : d'où ça vient, et ce qui marche vraiment | terrasse-bois-glissante-hiver |
 | 2026-12-19 | publié  | Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches | fenetre-baie-extension-ossature-bois-pose |
 | 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
+| 2026-12-28 | publié  | Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois | extension-bois-zone-inondable-libourne |
+
+**Run du 28/12/2026 : article préparé le 26/12, repris et redaté au 28/12.** Sujet **bois**.
+Règlement du PPRI du Libournais et plaquette AQC (mars 2024) relus en texte intégral le
+28/12 : citations confirmées. Corrigé : trois attributions au CEPRI non vérifiées (la
+plaquette est de l'AQC seule), et ajout de l'interdiction de principe des constructions
+nouvelles en zone rouge. Approbation au 16/06/2003 confirmée ; une stratégie locale de 2017
+recommandait la révision des PPRI en aval de Libourne, aucun nouveau texte trouvé. ⚠️ Le
+règlement de 2003 classe la zone des Pradasses aux Billaux en « blanche hachurée de rouge ».
+Maillage 4 bis : `plui-libournais-extension-bois` et `surelevation-ossature-bois-maison`.
+Images : cover, clôture et prairie dans le dossier du slug (provenance exacte non consignée par
+le run du 26/12), plus deux photos maison. Prochain article : **aluminium**.
 
 **Run du 23/12/2026, publié le 24/12 (redaté au 24/12 par le run du 24/12, sans rédiger
 d'autre article).** Commit `99c4274`, poussé et déployé par une **autre session** : au

@@ -2377,7 +2377,10 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
 | 2026-12-28 | publié  | Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois | extension-bois-zone-inondable-libourne |
 
-**Run du 28/12/2026 : article préparé le 26/12, repris et redaté au 28/12.** Sujet **bois**.
+**Run du 28/12/2026 : publié après validation de David (article préparé le 26/12, redaté).**
+Commit `c0cb886`, version Cloudflare `e38813ac`, **200 confirmé trois fois**, images, sitemap
+et deux liens rétroactifs vérifiés en ligne. **IndexNow 200. Search Console : « Indexation
+demandée » vue à l'écran** (`/u/8/`). Sujet **bois**.
 Règlement du PPRI du Libournais et plaquette AQC (mars 2024) relus en texte intégral le
 28/12 : citations confirmées. Corrigé : trois attributions au CEPRI non vérifiées (la
 plaquette est de l'AQC seule), et ajout de l'interdiction de principe des constructions

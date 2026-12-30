@@ -2376,9 +2376,14 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-19 | publié  | Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches | fenetre-baie-extension-ossature-bois-pose |
 | 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
 | 2026-12-28 | publié  | Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois | extension-bois-zone-inondable-libourne |
-| 2026-12-30 | proposé | Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion | pergola-veranda-aluminium-abf-monument-historique |
+| 2026-12-30 | publié  | Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion | pergola-veranda-aluminium-abf-monument-historique |
 
-**Run du 30/12/2026 : article préparé, en attente de la validation de David (non commité).**
+**Run du 30/12/2026 : publié après validation de David.** Commit `51def70`, version Cloudflare
+`a15c12e0`, **200 confirmé trois fois**. **IndexNow 200. Search Console : « Indexation demandée »
+vue à l'écran** (`/u/8/`). ⚠️ Session démarrée dans l'ancienne copie iCloud du dépôt : les règles
+`npm run build` et `git …` ne s'y appliquent pas, d'où des demandes d'autorisation en série. Dans
+ce cas, faire d'abord un `cd` seul vers le bon dépôt, puis les commandes de la liste à l'identique.
+La page `/verandas` existe : cible à privilégier pour les sujets véranda.
 Test de cadence passé (dernière entrée 28/12, bois), donc sujet **aluminium**. Réserve vide,
 trou trouvé par recoupement : l'ABF n'avait qu'une section générale dans le guide urbanisme.
 Sources lues : ministère de la Culture (abords, délais), UDAP de la Gironde, fiche vérandas

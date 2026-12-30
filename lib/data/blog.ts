@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'pergola-veranda-aluminium-abf-monument-historique',
+    titre: "Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion",
+    extrait:
+      "Oui, une pergola ou une véranda en aluminium peut être acceptée près d'un monument historique, à condition d'être dessinée à partir de la maison et non choisie telle quelle au catalogue. Volume, rythme des ouvertures, teinte, visibilité, règlement de la juridiction de Saint-Émilion et échange avant le dépôt : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2026-12-30',
+    categorie: 'Guide · Pergolas et vérandas aluminium',
+    image: '/images/blog/pergola-veranda-aluminium-abf-monument-historique/saint-emilion-couverture.webp',
+    imageLargeur: 1200,
+    imageHauteur: 900,
+  },
+  {
     slug: 'extension-bois-zone-inondable-libourne',
     titre: 'Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois',
     extrait:

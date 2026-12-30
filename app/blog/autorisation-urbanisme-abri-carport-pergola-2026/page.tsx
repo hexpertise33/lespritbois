@@ -486,7 +486,11 @@ export default function ArticleAutorisationUrbanisme2026Page() {
               <p className="font-body-lg text-body-lg text-on-surface-variant">
                 Sur ces chantiers, nous adaptons en amont les essences, les teintes et les volumes pour maximiser les
                 chances d&apos;un avis favorable dès le premier dépôt : un aller-retour avec l&apos;ABF peut coûter
-                plusieurs mois à un projet mal préparé.
+                plusieurs mois à un projet mal préparé. Pour l&apos;aluminium, nous détaillons{' '}
+                <a href="/blog/pergola-veranda-aluminium-abf-monument-historique" className={lienInterne}>
+                  ce que l&apos;ABF regarde sur une pergola ou une véranda près d&apos;un monument historique
+                </a>
+                .
               </p>
             </section>
 

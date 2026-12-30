@@ -702,8 +702,11 @@ export default function ArticleVerandaAluminiumPage() {
                 le Libournais comme à Saint-Émilion, les périmètres de monuments historiques sont fréquents :{' '}
                 <strong className="text-primary font-semibold">l&apos;avis de l&apos;Architecte des Bâtiments de France
                 </strong>{' '}
-                y est alors requis, ce qui allonge les délais et pèse sur les choix esthétiques. Mieux vaut le savoir
-                avant de dessiner.
+                y est alors requis, ce qui allonge les délais et pèse sur les choix esthétiques. Mieux vaut savoir{' '}
+                <a href="/blog/pergola-veranda-aluminium-abf-monument-historique" className={lienInterne}>
+                  comment dessiner une véranda aluminium en secteur protégé
+                </a>{' '}
+                avant de se lancer.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant">
                 Dernier point à ne pas oublier : une véranda close et couverte génère de la surface taxable, la{' '}

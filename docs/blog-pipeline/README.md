@@ -2376,6 +2376,23 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-19 | publié  | Fenêtres et baies d'une extension en ossature bois : où les poser dans le mur, et comment les rendre étanches | fenetre-baie-extension-ossature-bois-pose |
 | 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
 | 2026-12-28 | publié  | Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois | extension-bois-zone-inondable-libourne |
+| 2026-12-30 | proposé | Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion | pergola-veranda-aluminium-abf-monument-historique |
+
+**Run du 30/12/2026 : article préparé, en attente de la validation de David (non commité).**
+Test de cadence passé (dernière entrée 28/12, bois), donc sujet **aluminium**. Réserve vide,
+trou trouvé par recoupement : l'ABF n'avait qu'une section générale dans le guide urbanisme.
+Sources lues : ministère de la Culture (abords, délais), UDAP de la Gironde, fiche vérandas
+UDAP 14, fiche piscines UDAP Auvergne-Rhône-Alpes, règlement de l'AVAP du Grand
+Saint-Émilionnais (modification du 28/03/2019, article 2.4.4 vérandas : kit exclu, moins d'un
+tiers de la façade principale, bois ou métal peint ; « pergola » absent du texte).
+⚠️ Non confirmé : version de l'AVAP en vigueur en 2026 ; règlement du SPR de Libourne non lu ;
+recours transféré au préfet de département depuis le 29/07/2026 selon un seul cabinet d'avocats
+(décret n° 2026-674, article 13), d'où la formule « le préfet désigné dans la décision ».
+Silence de l'ABF : non traité. Maillage 4 bis : `autorisation-urbanisme-abri-carport-pergola-2026`
+(section ABF) et `veranda-aluminium-isolation-urbanisme-budget` (urbanisme). Images : cover
+Saint-Émilion Pexels 39727046 (Sergei Gussev), façade Pexels 34828573, dessin Pexels 17077378,
+deux photos maison de Saint-Pey-de-Castets. **Aucune photo maison de véranda ni de chantier en
+secteur protégé** : à photographier. Prochain article : **bois**.
 
 **Run du 28/12/2026 : publié après validation de David (article préparé le 26/12, redaté).**
 Commit `c0cb886`, version Cloudflare `e38813ac`, **200 confirmé trois fois**, images, sitemap

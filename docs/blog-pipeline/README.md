@@ -2377,9 +2377,13 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
 | 2026-12-28 | publié  | Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois | extension-bois-zone-inondable-libourne |
 | 2026-12-30 | publié  | Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion | pergola-veranda-aluminium-abf-monument-historique |
-| 2027-01-01 | à valider | Extension en ossature bois : dalle béton ou plancher bois sur vide sanitaire ? | plancher-bois-ou-dalle-extension-ossature-bois |
+| 2027-01-01 | publié  | Extension en ossature bois : dalle béton ou plancher bois sur vide sanitaire ? | plancher-bois-ou-dalle-extension-ossature-bois |
 
-**Run du 01/01/2027 : préparé, en attente de la validation de David.** Test de cadence passé
+**Run du 01/01/2027 : publié après validation de David.** Commit `9baa535`, version Cloudflare
+`19887cca`, **200 confirmé trois fois**, deux liens rétroactifs vérifiés en ligne. **IndexNow 200.
+Search Console : « Indexation demandée » vue à l'écran** (`/u/8/`). ⚠️ `publier-article.sh` attend
+les articles maillés sous forme de **chemins** (`app/blog/<slug>/page.tsx`), pas de slugs : un
+premier lancement a échoué avant tout commit pour cette raison. Test de cadence passé
 (dernière entrée 30/12, aluminium), donc sujet **bois**. Réserve vide, trou trouvé par
 recoupement : « vide sanitaire » n'apparaissait qu'en mentions ponctuelles dans trois articles.
 Sources lues : fiche A.2 SMABTP/FFB du baromètre 2025 (ventilation 1/150e, 0,30 m, position des

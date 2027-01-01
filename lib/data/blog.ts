@@ -17,6 +17,17 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: 'plancher-bois-ou-dalle-extension-ossature-bois',
+    titre: 'Extension en ossature bois : dalle béton ou plancher bois sur vide sanitaire ?',
+    extrait:
+      "Sur un terrain plat et stable, la dalle béton est le choix naturel ; en pente, sur sol argileux ou quand le béton accède mal, le plancher bois prend l'avantage, à condition que le vide sanitaire soit réellement ventilé. Niveau avec la maison, confort, termites, tableau de décision et lignes à exiger au devis : le guide d'un artisan à Libourne, en Gironde.",
+    date: '2027-01-01',
+    categorie: 'Guide · Ossature bois',
+    image: '/images/chantiers/extension-ossature-bois-levage-ossature-sur-dalle-gironde.jpg',
+    imageLargeur: 880,
+    imageHauteur: 1100,
+  },
+  {
     slug: 'pergola-veranda-aluminium-abf-monument-historique',
     titre: "Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion",
     extrait:

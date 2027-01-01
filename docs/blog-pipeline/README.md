@@ -2377,6 +2377,21 @@ Statuts : `idée` · `proposé` · `publié` · `écarté`.
 | 2026-12-24 | publié  | Changer la toiture d'une véranda sans changer la véranda : quand c'est possible, et ce qu'il faut vérifier avant | changer-toiture-veranda-polycarbonate-panneaux |
 | 2026-12-28 | publié  | Agrandir sa maison en zone inondable à Libourne : ce que le PPRI permet, et comment construire en bois | extension-bois-zone-inondable-libourne |
 | 2026-12-30 | publié  | Pergola ou véranda aluminium près d'un monument historique : ce que l'ABF regarde, de Libourne à Saint-Émilion | pergola-veranda-aluminium-abf-monument-historique |
+| 2027-01-01 | à valider | Extension en ossature bois : dalle béton ou plancher bois sur vide sanitaire ? | plancher-bois-ou-dalle-extension-ossature-bois |
+
+**Run du 01/01/2027 : préparé, en attente de la validation de David.** Test de cadence passé
+(dernière entrée 30/12, aluminium), donc sujet **bois**. Réserve vide, trou trouvé par
+recoupement : « vide sanitaire » n'apparaissait qu'en mentions ponctuelles dans trois articles.
+Sources lues : fiche A.2 SMABTP/FFB du baromètre 2025 (ventilation 1/150e, 0,30 m, position des
+ouvertures), résumé CODIFAB/FCBA 2026 (**résumé seul**), page termites du ministère (mise à jour
+du 10/04/2026). ⚠️ Non lus : NF DTU 31.2 et 51.3, cités à travers la fiche ; Légifrance en 403.
+Les préférences par type de terrain sont un raisonnement d'artisan, à confirmer par David.
+Maillage 4 bis : `extension-bois-zone-inondable-libourne` et
+`sol-argileux-gironde-etude-de-sol-extension`. Images : quatre photos maison, dont la cover
+(880 x 1100, portrait, déjà en galerie de `/devis-extension`), et un solivage Unsplash
+5TpEd8uTtsU (Troy Allen). **Aucune photo maison de plancher bois sur vide sanitaire** : à
+photographier. ⚠️ Session démarrée dans l'ancienne copie iCloud : un changement de dossier du
+projet règle les demandes d'autorisation en série. Prochain article : **aluminium**.
 
 **Run du 30/12/2026 : publié après validation de David.** Commit `51def70`, version Cloudflare
 `a15c12e0`, **200 confirmé trois fois**. **IndexNow 200. Search Console : « Indexation demandée »

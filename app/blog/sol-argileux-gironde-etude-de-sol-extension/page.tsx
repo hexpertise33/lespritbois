@@ -635,7 +635,10 @@ export default function ArticleSolArgileuxEtudeDeSolPage() {
                 .
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant">
-                Une fois les fondations arrêtées, tout le reste en découle : le niveau du plancher, la mise hors
+                Une fois les fondations arrêtées, tout le reste en découle :{' '}
+                <a href="/blog/plancher-bois-ou-dalle-extension-ossature-bois" className={lienInterne}>
+                  le choix entre dalle béton et plancher bois
+                </a>, le niveau du plancher, la mise hors
                 d&apos;eau du bas de la structure,{' '}
                 <a href="/blog/raccord-extension-ossature-bois-maison-existante" className={lienInterne}>
                   le raccord de l&apos;extension avec la maison existante

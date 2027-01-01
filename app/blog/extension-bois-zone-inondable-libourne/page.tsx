@@ -448,7 +448,10 @@ export default function ArticleExtensionBoisZoneInondableLibournePage() {
               <p className="font-body-lg text-body-lg text-on-surface-variant mb-5">
                 Nous construisons en bois, et nous ne dirons pas que le bois résout tout. Son avantage tient au poids et
                 au plancher. Une ossature est légère, et son plancher bois peut être porté au-dessus du sol, sur plots,
-                sur longrines ou au-dessus d&apos;un vide sanitaire. Se placer plus haut fait donc partie de sa logique
+                sur longrines ou{' '}
+                <a href="/blog/plancher-bois-ou-dalle-extension-ossature-bois" className={lienInterne}>
+                  au-dessus d&apos;un vide sanitaire
+                </a>. Se placer plus haut fait donc partie de sa logique
                 constructive. Cette légèreté a une contrepartie : l&apos;ancrage aux fondations se calcule, il ne
                 s&apos;improvise pas.
               </p>
